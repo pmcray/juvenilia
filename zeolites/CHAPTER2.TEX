@@ -1,0 +1,921 @@
+\hrule\medskip
+\seventeenss Chapter 2
+\medskip\hrule
+\medskip
+\leftline{\hskip 25pt Sorption and diffusion of gases in zeolites: theoretical} 
+\leftline{\hskip 25pt principles}
+\vskip 5cm 
+\leftline{\twelvess 2.1 Some basic concepts}
+\twelverm
+{\parindent=0pt
+In order to be able to design efficient industrial processes that utilise 
+the sorption of gases on zeolites for catalysis or gas separation, 
+it is vital to have detailed knowledge of the properties of the gas-zeolite 
+system. 
+These properties include the equilibrium loading of molecules per unit
+cell at a given temperature and pressure, how quickly equilibrium is reached 
+for a certain 
+change in pressure or temperature, how quickly and by what mechanism 
+the molecules move around 
+inside the zeolite crystallites both during the approach to equilibrium and at
+equilibrium, the structure of the sorbed phase (whether the molecules are  
+sorbed on fixed sites or form a mobile fluid-like state), 
+and the entropy and enthalpy of the sorbed 
+molecules. Thermodynamic and statistical mechanical considerations can shed 
+much light on these matters.} 
+
+Consider a bed of zeolite crystallites. Each crystallite is  
+surrounded by gas at pressure $P$
+and temperature $T$. The general conditions for mechanical, thermal and  
+chemical equilibrium 
+(i.e.~no net exchange of molecules between the phases) 
+between the 
+gaseous phase and the molecules sorbed on the zeolite are that the pressure, 
+temperature and chemical potential of the two phases be equal. An isotherm 
+is a plot of the equilibrium loading (number of molecules sorbed per unit 
+cell or other convenient unit of the zeolite) 
+as a function of pressure (or equivalently chemical potential) for a given 
+temperature. For an ideal 
+gas, the molar chemical potential is given by 
+$$ \mu = RT \ln \Biggl( {P \over P_0} \Biggr) - c_p T (\ln 
+\Biggl( {T \over T_0} \Biggr) - 1) \eqno(2.1) $$ 
+where $P_0$ and $T_0$ are the arbitrary reference pressure and temperature 
+respectively, and $c_p$ is the molar heat capacity at constant pressure. 
+For a phase consisting of a single species, the molar 
+chemical potential is equal to the molar Gibbs function (Finn~1986). 
+By definition, $\mu = ({\partial G \over \partial N})_{T,P}$ where  
+$G$ is the Gibbs function of the system and $N$ is the number of moles 
+in the system. But $G$ is an extensive function with 
+natural variables $T$ and $P$ that are both intensive. Therefore 
+$G = N \phi (T,P)$ Differentiating with respect to $N$ at constant $T$ and 
+$P$ gives $\mu = \phi (T,P)$. Therefore $G/N = \phi (T,P) = \mu$. From the  
+definition of the Gibbs function, for the sorbed phase
+$$ \mu = h - Ts \eqno(2.2) $$
+where $h$ is the enthalpy per mole of the sorbed phase 
+and $s$ is the entropy per mole of the sorbed phase. 
+If it is assumed that the enthalpy and entropy of the sorbed phase are 
+functions of loading only (which will be the case if adsorption takes place 
+onto fixed energetically homogeneous sites or, more generally, where the 
+distribution of molecules across sites is not a function of temperature), 
+it is then possible to determine these quantities empirically from a 
+family of isotherms. An isotere (line of constant loading) will cross each 
+isotherm at a particular pressure. Since the pressure and temperature at this 
+point are known it is possible to calculate the molar chemical potential. 
+A plot of temperature 
+v.~molar chemical potential for each point on the isostere
+gives the molar entropy from the gradient and the molar enthalpy from the 
+intersect on the ordinate axis. 
+
+The molar enthalpy is equal to the molar 
+integral heat of adsorption (total amount of heat evolved during  
+adsorption divided by the 
+number of moles of gas adsorbed). This will be equal 
+to the differential heat of adsorption (amount of heat given off when an 
+additional mole of gas is adsorbed, also known as the differential 
+enthalpy) if all adsorption sites are identical 
+and there are no interactions between the sorbed particles. 
+The differential enthalpy 
+is a very important quantity because adsorption can be a strongly exothermic 
+process, which can lead to large temperature rises in the crystallite 
+with a very important effect on 
+the kinetic behaviour of the system. 
+
+The entropy of the sorbed phase is generally assumed to be 
+primarily configurational in
+origin (i.e.~only a weak function of temperature). 
+It is a useful quantity because it provides information about the 
+arrangement of the sorbed molecules inside the zeolite, and particularly 
+about any change in their phase. This will be observed as a step change
+in the molar entropy at a particular loading. 
+\bigskip
+
+\leftline{\twelvess 2.2 Model isotherms: Langmuir type}
+{\parindent=0pt
+A large number of analytical models have been proposed over the years to 
+describe gas-zeolite systems with varying degrees of success 
+(Barrer~1978, Ruthven~1984). 
+Such systems are usually found to obey Henry's law (loading proportional to 
+pressure) at low pressure. At higher pressure, a Langmuir isotherm sometimes
+provides an adequate fit. Although originally developed for adsorption on
+exposed 
+surfaces, the basic idea can be applied to adsorption in zeolites, which 
+takes place on {\it internal\/} surfaces. 
+Molecules are assumed to be adsorbed onto identical,
+discrete sites. The rate at which molecules are absorbed is proportional to
+the pressure (which determines the probability of a molecule striking a 
+particular site in unit time) and the number of vacant sites. The rate at 
+which molecules are desorbed is proportional to the number of occupied sites.
+At equilibrium, these two rates are equal 
+$$ k_a P (1 - \Theta) N = k_d \Theta N \eqno(2.3) $$
+where $k_a$ and $k_d$ are constants, $\Theta$ is the fraction of occupied 
+sites and $N$ is the total number of sites. Rearranging with 
+$k = k_d/k_a$ leads to
+$$ \Theta = {P \over k + P}. \eqno(2.4) $$
+It is often convenient to express the loading as molecules per cage. 
+Consequently
+$$ n = {aP \over k + P} \eqno(2.5) $$ 
+where $n$ is the number of molecules per cage and
+$a$ is the number of sites per cage. At low pressure, $P \ll k$ and thus
+$n=aP/k$, so Henry's law is recovered.} 
+
+For a system where there are two types of site with different probabilities 
+per unit time of a particle being desorbed, a double Langmuir model 
+suggests itself. 
+$$\eqalignno{n &= n_1 + n_2 \cr
+&= \Theta_1 a_1 + \Theta_2 a_2 & (2.6) \cr}
+$$
+where $n_1, n_2$ are the numbers of molecules occupying sites of type 1 and 
+type 2 respectively, $\Theta_1, \Theta_2$ are the fraction of sites of type 1
+and type 2 respectively occupied and $a_1, a_2$ are the number of sites of 
+type 1 and type 2 respectively per cage. At equilibrium, the number of sites
+of each occupied will be constant. Therefore by the same argument given
+above for the single Langmuir isotherm
+$$ n = {a_1 P \over k_1 + P} + {a_2 P \over k_2 + P} \eqno(2.7) $$
+where $k_1, k_2$ are constants. Figure~2.1 shows typical forms for
+single and double Langmuir isotherms. Arbitrary values for the constants 
+were used. The saturation limit was 12 molecules per cage.
+
+\bigskip
+\centerline{\epsfysize=6cm \epsffile{langmuir.ps}}
+\centerline{Figure 2.1 Typical forms for single and double Langmuir isotherms}
+\bigskip
+
+The reasoning can be extended to any number of
+types of site. However, because each extra type of site adds two unknowns, it 
+is probably not satisfactory to attempt an unconstrained fit to the 
+experimental data for a model with more unknowns than 
+the double Langmuir model. 
+
+Another well known model isotherm is that due to Dubinin and his 
+collaborators (Dubinin, Zaverina and Radushkevich~1947, Dubinin~1967,
+Dubinin and Stoeckli~1980). 
+They modified the earlier volume filling theory of Polanyi. 
+If the volume of the sorbed phase is assumed to be proportional to the 
+loading then 
+$$ n = n_0 \exp \Biggl( - \Biggl( {A \over E} \Biggr)^2 \Biggr) \eqno(2.8) $$
+where $n_0$ is the saturation loading of molecules per cage, $E$ is a 
+constant and 
+$$ A = RT \ln \Biggl( {P_0 \over P} \Biggr) \eqno(2.9) $$
+where $P_0$ is the saturation vapour pressure. Substituting in (2.8) for 
+$A$ leads to
+$$ n = n_0 \exp \Biggl( - \Biggl( {RT \over E} 
+\ln \Biggl( {P_0 \over P} \Biggr) \Biggr)^2 \Biggr). \eqno(2.10) $$ 
+This model has been applied with some success to 
+zeolitic systems especially for pressures well below the saturation level
+and is therefore particularly satisfactory for describing the sorption of 
+so-called permanent gases on zeolites. 
+Derrah, Loughlin and Ruthven~(1971) applied it to methane on Na~zeolite~A. 
+Choudray, Mayadevi and Pal Singh~(1995) found that the Dubinin-Polanyi 
+model fitted the isotherms of methane on Na~zeolite~X, Na~zeolite~Y and 
+Na~mordenite, while a Langmuir model was more satisfactory for carbon
+dioxide sorbed on the same zeolites.
+\bigskip
+
+\leftline{\twelvess 2.3 Model isotherms: Fermi-Dirac statistics}
+{\parindent=0pt
+If it is assumed that each molecule in a zeolite cage is adsorbed on a site of
+a particular energy then the system will obey Fermi-Dirac statistics 
+because each site can only either be empty or occupied by a single 
+molecule. If the
+degeneracy of the $i$th energy level $\epsilon_i$ is $g_i$ then  
+the mean number of molecules occupying that level $n_i$ is given by  
+$$ n_i = {g_i \over {1 + \exp \Bigl({{\epsilon_i - \mu} \over kT} \Bigr)}} 
+\eqno(2.11) $$
+where $\mu$ is the chemical potential, 
+$k$ is Boltzmann's constant and $T$ is the temperature. If there are $N$ 
+different energy levels, the mean number of 
+molecules occupying each cage $n$ is 
+$$ n = \sum_{i=1}^N
+{g_i \over {1 + \exp \Bigl({{\epsilon_i - \mu} \over kT} \Bigr)}}. 
+\eqno(2.12) $$
+At equilibrium, the chemical potential of the sorbed phase will be equal 
+to that of the gaseous phase above the zeolite. 
+From (2.1), the chemical potential of one
+molecule of an ideal gas is 
+$$ \mu = \mu_0(T) + kT \ln \Biggl( {P \over P_0} \Biggr) \eqno(2.13) $$
+where $P_0$ is the arbitrary reference pressure. 
+$\mu_0 = c_P T (1 - \ln (T/T_0))$ where  $c_P$ is the heat capacity per 
+molecule at constant pressure and $T_0$ is the arbitrary 
+reference temperature.
+Then
+$$ \eqalignno{
+n & = \sum_{i=1}^N
+{g_i \over {1 + \exp \Bigl(
+{{\epsilon_i - \mu_0 - kT \ln (P/P_0) } \over kT} \Bigr)}} \cr
+& = \sum_{i=1}^N
+{g_i \over {1 + \exp \Bigl( {{\epsilon_i - \mu_0} \over kT} \Bigr)} 
+\exp \Bigl( {{kT \ln (P_0/P)} \over kT} \Bigr) } \cr
+&  = \sum_{i=1}^N
+{g_i \over {1 + {\Bigl( {P_0 \over P} \Bigr) } 
+\exp \Bigl( {{\epsilon_i - \mu_0} \over kT} \Bigr) }}. & (2.14) \cr
+}$$
+At low pressure, 
+the right hand side of the denominator of the above expression 
+will be much greater than unity. So
+$$ n = \Biggl( {P \over P_0} \Biggr) \sum_{i=1}^N  g_i  
+\exp \Biggl( {{\epsilon_i - \mu_0} \over kT} \Biggr). \eqno(2.15)
+$$
+Thus the model predicts that at low pressure the loading will be 
+proportional to pressure, which is what is
+to be expected in the Henry's law region. However, two problems are 
+encountered in developing the analysis further. The first is that
+the energy levels in the cages or their degeneracies are not known, 
+although they could, in principle, be determined from a Metropolis 
+{\it et al\/} algorithim Monte Carlo simulation of the system.
+The second is that the absolute value of the chemical 
+potential is undetermined as only entropy changes and not 
+absolute entropies are dealt with 
+by classical thermodynamics. This problem might be circumvented using the 
+fact 
+that an expression for the absolute entropy of an ideal gas can be derived 
+using statistical mechanical arguments following Sackur and Tetrode
+(see Finn~1986). This would allow the values of the 
+reference pressure and temperature in the expression to be found.} 
+
+If the energy and degeneracy of each level were known, it would 
+be possible to determine $n$ as function of $P$ and so be able to
+calculate the ratio of the chemical diffusion coefficient to the tracer 
+diffusion coefficient
+(see section~2.7) and the enthalpy and entropy of the sorbed phase.
+Hysteresis is commonly observed for sorption of
+gases on zeolites i.e.~$n$ is not a unique function of $P$ 
+hence $\epsilon_i$ and 
+$g_i$ cannot be fixed for the cages in a zeolite crystallite, 
+but must depend upon the history of the crystallite. Yet another problem is
+the assumption that each cage can be treated as a system separate from its
+neighbours. Molecules must pass through the outer cages of a crystallite in
+order to reach the inner cages. Molecules entering the crystallite will be 
+adsorbed on the initial sites they encounter. These sites will be 
+in the outer cages. 
+It is possible that the presence of molecules adsorbed on these sites 
+can reduce the probability of further molecules being adsorbed. Newly 
+incoming molecules will find some (or all) of the adsorption sites in the 
+cage already 
+occupied. They are thus more likely to be desorbed from the mobile, high 
+potential state in which molecules exist before being adsorbed on a fixed 
+site. These molecules are less likely to enter the inner cages, leaving these
+cages depleted in population relative to the outer cages.
+Applying a larger pressure (i.e.~a larger chemical potential gradient
+through the crystallite)
+can knock molecules out of their adsorption sites in the outer cages. These
+molecules can then be re-adsorbed in sites in inner cages, freeing up
+sites in the outer cages for incoming molecules. This is one possible 
+explanation for the large aliquot effect (see chapter~6) and also for the 
+fact that desorption kinetics are often much slower than adsorption kinetics. 
+
+Although it would, in principle, 
+be possible to determine the values for $\epsilon_i$ and $g_i$ by writing a
+computer program to determine the values that give the best fit to 
+experimental data, the fact that there are so many free parameters to be 
+determined would render the results of dubious usefulness. A better 
+scheme would be use Metropolis {\it et al\/} 
+Monte Carlo simulations to determine 
+some or all of the parameters (see chapter~5). 
+\bigskip
+
+\leftline{\twelvess 2.4 Thermodynamics of diffusive processes}
+{\parindent=0pt
+The irreversible thermodynamics required to describe diffusive processes was 
+first investigated by Onsager (1931a,b). The basic assumption he made was 
+that an isolated thermodynamic system is stable with respect to 
+time when its entropy is at a
+maximum and its free energy at a minimum. 
+The second law of thermodynamic permits only processes in which the
+entropy of the system remains constant or increases. It is therefore 
+reasonable to assume that the evolution of a system is controlled by 
+the time rate of change of its entropy. If $J_k$ is a generalised flux of 
+matter or heat for the system then a basic assumption of irreversible  
+thermodynamics is that the rate of entropy generation due to the flux is
+proportional to its magnitude. Thus the time rate of change of 
+the molar entropy $s$ of the system for $N$ generalised fluxes is given by 
+$$ {{\rm d}s \over {\rm d}t} = - \sum_{k=1}^N J_k X_k \eqno(2.16) $$ 
+where $t$ is the time. In a system experiencing friction, the rate of heat 
+generation is given by the flux multiplied by the frictional force. By
+analogy, the constant of proportionality
+$X_k$ can be thought of as a generalised force. It is related then to the 
+flux by the expression
+$$ J_k = - \sum_{j=1}^N L_{jk} X_j \eqno(2.17) $$ where $L_{jk}$ is the 
+Onsager 
+phenomenological coefficient linking the fluxes of types $j$ and $k$. 
+The
+effect of the temperature gradient on the matter flux or the concentration 
+gradient of one species on the flux of another can thus be taken into account.  
+The expression is simplified by the use of the 
+Onsager reciprocity relation, derived from the principle of 
+microscopic reversibility, which states that $L_{kj} = L_{jk}$.   
+The reasonableness of equation~(2.17) is suggested by considering an 
+analogy with Ohm's law, Fourier's law of 
+heat transfer and similar relations in which the flux is proportional to a
+driving force. Combining equations~(2.16) and (2.17) gives
+$$\eqalignno{ 
+{{\rm d}s \over {\rm d}t} &= - \sum_{k=1}^N 
+\Biggl( \sum_{j=1}^N L_{jk} X_j \Biggr) X_k \cr 
+&= L_{11} X_1 X_1 + L_{\rm cross} X_2 X_1 + L_{\rm cross} X_1 X_2 + 
+L_{22} X_2 X_2 & (2.18) \cr 
+}$$ 
+for two fluxes, with  
+$L_{\rm cross} = L_{12} = L_{21}$ using the Onsager reciprocity relation.
+This relation arises from the fact that 
+because of the principle of microscopic 
+reversibility, the matrix of phenomenological coefficients is symmetrical.} 
+                
+For systems close to equilibrium, it can be assumed that the extensive 
+thermodynamic functions depend upon the state variables in the same manner 
+as for systems at equilibrium. The central equation of thermodynamics is a
+mathematical expression of the second law of thermodynamics
+$$ {\rm d}U = T \, {\rm d}S - P \, {\rm d}V + \sum_i \mu_i \, {\rm d}n_i 
+\eqno(2.19) $$
+where $U$ is the internal energy, 
+$T$ is the temperature, $P$ is the 
+pressure, $\mu_i$ is the chemical potential of the $i$\/th species and 
+$n_i$ is the number of molecules of the $i$\/th species that the system 
+contains. In the case of zeolitic frameworks, the change in the lattice 
+parameter of the unit cell on loading with gas is ${<}0.1$\% (see chapter~8), 
+corresponding to a change in volume of ${<}0.3\%$. It is therefore reasonable to 
+take the volume of the system as constant. 
+Rearranging~(2.19) leads to
+$$ {\rm d}s = {{\rm d}u \over T} - 
+\sum_i {\mu_i \over T} \,{\rm d}c_i \eqno(2.20) $$ 
+where
+$s$ is the entropy per unit volume, $u$ is the internal energy per unit 
+volume and $c_i$ is the concentration of the $i$\/th species (i.e.~the number 
+of molecules of the $i$\/th species per unit volume). The change in entropy 
+per unit time $\sigma$ for the system is given by integrating over the
+volume of the system 
+$$ \sigma = \int_V {{\rm d} s \over {\rm d} t} \, {\rm d} V 
+= \int_V \Biggl( {1 \over T} {{\rm d} u \over {\rm d} t} 
+- \sum_i {\mu_i \over T} {{\rm d} c_i \over {\rm d} t} \Biggr) 
+\, {\rm d}V. \eqno(2.21) $$ 
+Substituting for ${\rm d}u/{\rm d}t$ and ${\rm d}c_i/{\rm d}t$ using 
+the equation for the conservation of matter 
+$$ {{\rm d}c_i \over {\rm d}t} \propto \nabla . {\bf J}_i \eqno(2.22) $$ where $J_i$ is the matter 
+current density of the $i$\/th species and the equation for the conservation
+of heat 
+$$ {{\rm d}u \over {\rm d}t} \propto \nabla . {\bf Q} \eqno(2.23) $$ 
+where $Q$ is the heat current density gives
+$$ \sigma = \int_V \Biggl(  - {1 \over T}  \nabla . {\bf Q} + 
+\sum_i ~{\mu_i \over T} \nabla . {\bf J}_i \Biggr) \, {\rm d}V. 
+\eqno(2.24) $$
+Now
+$$ \nabla . (p {\bf q}) = p \nabla . {\bf q} + {\bf q} \nabla p \eqno(2.25) 
+$$ where $p$ is an arbitrary scalar and $\bf q$ is an arbitrary vector. 
+Applying (2.25) to (2.24) leads to
+$$ \sigma = - \int_V \nabla . \Biggl( {{\bf Q} \over T} 
+- \sum_i {{\mu_i {\bf J}_i} \over T} \Biggr) \, {\rm d}V 
++ \int_V \Biggl( {\bf Q.} \nabla \Biggl( {1 \over T} \Biggr) - 
+\sum_i {\bf J}_i. \nabla \Biggl( {\mu_i \over T} \Biggr) \Biggr) 
+\, {\rm d}V. \eqno(2.26) $$
+The application of Gauss's theorem to the first term on the right hand side 
+of~(2.26) gives 
+$$ \int_V \nabla . \Biggl( {{\bf Q} \over T} - 
+\sum_i {{\mu_i {\bf J}_i} \over T} \Biggr) \, {\rm d}V
+= \int_A \Biggl( {{\bf Q} \over T} 
+- \sum_i {{\mu_i {\bf J}_i} \over T} \Biggr){\bf .}{\rm d}{\bf A} \eqno(2.27) 
+$$ where $A$ is the surface area of the system. 
+Equation (2.27) is the rate of 
+entropy generated in the element 
+due to external processes 
+i.e.~the matter and heat fluxes in and out of the element. The rate of
+entropy generated in the element due to internal processes is given by 
+the second term on the right hand side of~(2.26)
+$$ \int_V \Biggl( {{{\rm d} s} \over {{\rm d} t}} \Biggr)_{\rm internal}
+\, {\rm d}V = \int_V \Biggl( {\bf Q} . \nabla \Biggl( {1 \over T} \Biggr)
+- \sum_i {\bf J}_i . \nabla 
+\Biggl( {\mu_i \over T} \Biggr) \Biggr) \, {\rm d}V. \eqno(2.28)
+$$ If a single species of matter is present, then from (2.18) 
+$$\displaylines{
+\qquad {{\rm d}s \over {\rm d}t} = 
+L_{\rm heat} 
+\nabla \Biggl( {1 \over T} \Biggr) . \nabla
+\Biggl( {1 \over T} \Biggr) + 
+L_{\rm cross} 
+\nabla \Biggl( {\mu \over T} \Biggr) . \nabla 
+\Biggl( {1 \over T} \Biggr) \hfill\cr
+\hfill L_{\rm cross}  
+\nabla \Biggl( {1 \over T} \Biggr) . \nabla \Biggl( {\mu \over T} \Biggr) +
+L_{\rm matter}  
+\nabla \Biggl( {\mu \over T} \Biggr) . \nabla \Biggl( {\mu \over T} \Biggr).
+\qquad (2.29) \cr
+}$$ 
+Comparing (2.29) with (2.28) leads to 
+$$ {\bf J} = - L_{\rm matter} \nabla \Biggl( {\mu \over T} \Biggr) 
+- L_{\rm cross} {1 \over T^2} \nabla T, \eqno(2.30) $$ 
+$$ {\bf Q} = - L_{\rm cross} \nabla \Biggl( {\mu \over T} \Biggr) 
+- L_{\rm heat} {1 \over T^2} \nabla T. \eqno(2.31) $$
+
+In general for zeolites, it is found that 
+the diffusion of heat is significantly faster 
+than the diffusion of matter, so the system can be considered isothermal. 
+Consequently
+$$ {\bf J} = - {L_{\rm matter} \over T} \nabla \mu. \eqno(2.32) $$ 
+In one dimension, incorporating the temperature into the phenomenological 
+coefficient
+$$ J = - L \Biggl( {{\partial \mu} \over {\partial x}} \Biggr)_T. 
+\eqno(2.33) $$ 
+Thus the magnitude of the 
+matter current density is proportional to the chemical potential
+gradient and the current flows from regions of high chemical potential to 
+regions of low chemical potential. 
+
+The current density at any point can be written as the product of the 
+concentration and some quantity with the dimensions of velocity. This is 
+the drift velocity $\bigl< v \bigr>$, 
+and can be thought of as the mean extra component  
+of velocity in the direction of the flow. 
+$$ J = \bigl< v \bigr> c. \eqno(2.34) $$ Substituting (2.32) into (2.33)
+$$ L \Biggl( {{\partial \mu} \over {\partial x}} \Biggr)_T = - \bigl< v
+\bigr> c. 
+\eqno(2.35) $$ 
+Writing $L = Mc$ where $M$ is the mobility leads to  
+$$ M \Biggl( {{\partial \mu} \over {\partial x}} \Biggr)_T = 
+- \bigl< v \bigr> \eqno(2.36) $$ 
+$$ M = { - \bigl< v \bigr> \over \Bigl( {{\partial \mu} \over {\partial x}} 
+\Bigr)_T}. \eqno(2.37) $$ 
+As both $v$ and the chemical potential gradient are quantities that are 
+experimentally measurable, it is therefore possible to determine $M$, 
+which is seen to be the drift velocity per unit chemical potential gradient. 
+Consequently, from (2.36) in (2.34) 
+$$ J = - cM \Biggl( {{\partial \mu} \over {\partial x}} \Biggr)_T. 
+\eqno(2.38) $$
+\bigskip
+
+\leftline{\twelvess 2.5 Fick's laws of diffusion}
+{\parindent=0pt
+Diffusion was first studied scientifically by the remarkable 
+Scottish chemist Thomas Graham. The German physiologist Adolph Fick in 
+attempting to replicate Graham's experiment, proposed a law to describe 
+diffusion processes by analogy with Ohm's law and Fourier's law of heat 
+transfer. He suggested that the matter current density is proportional to
+the concentration gradient
+$$ J = - D_c \Biggl( {{\partial c} \over {\partial x}} \Biggr)_T. 
+\eqno(2.39) $$ This
+equation is known as Fick's first law and can be thought of as defining
+the chemical diffusion coefficient $D_c$ (also known as the 
+transport diffusion coefficient or, simply, the diffusion coefficient). 
+Fick's second law 
+$$ \Biggl( {{\partial c} \over {\partial t}} \Biggr)_T 
+= D_c \Biggl( {{\partial^2 c} \over {\partial x^2}} \Biggr)_T, \eqno(2.40) $$ 
+is derived by
+assuming that matter is conserved and applying Gauss's theorem to the 
+integral of $J$ over the surface of an infinitestimal volume. Solving the 
+equation with the boundary conditions appropriate for a particular physical 
+systems gives an expression for the concentration as function of space, time
+and the chemical diffusion coefficient (Crank~1975). 
+Thus it is possible to determine the 
+chemical diffusion coefficient by fitting the solution of Fick's second law 
+for the appropriate boundary conditions to measurements of 
+time v.~concentration} 
+
+An explicit expression for $D_c$ is sometimes useful. It can be 
+obtained by comparing equations (2.38) and (2.39). This leads to  
+$$ c M \Biggl( {{\partial \mu} \over {\partial x}} \Biggr)_T 
+= D_c \Biggl( {{\partial c} \over {\partial x}} \Biggr)_T. \eqno(2.41) $$
+Rearranging gives
+$$ D_c = c M \Biggl( {{\partial \mu} \over {\partial c}} \Biggr)_T. 
+\eqno(2.42) $$ 
+\bigskip
+\vfill\eject
+
+\leftline{\twelvess 2.6 Molecular motions in systems at equilibrium}
+{\parindent=0pt
+If a system is at equilibrium, the chemical potential will everywhere be 
+equal (neglecting fluctuations), and therefore there will be no net flow of
+matter from one region to another. 
+However, the individual constituents of the system can still, in 
+general, move away from their initial positions. The rate at which a particle 
+can do this will depend on the type of system. A metal atom may have little 
+opportunity to move away from its initial position (ignoring vibrations around
+its equilibrium position) unless it encounters a vacancy. But in fluid systems,
+particles have much more freedom of movement. Molecules sorbed in zeolites can
+either be bound on fixed sites or form a mobile fluid-like phase. In the first 
+case, the molecule will in general be able to jump from site to site 
+and thus move 
+through the crystallite. In the latter case, the motion of the molecule will
+be determined by its interactions with the 
+zeolite framework, cations and other molecules.} 
+
+Chandrasekhar~(1943) produced the seminal early study of Markovian 
+random walks in three dimensions that provided a rigorous derivation of 
+the familiar expression for the tracer diffusion coefficients in terms of 
+the mean jump length and time between jumps and 
+laid the foundation for subsequent work.
+K{\"a}rger and Ruthven~(1992) provide an excellent treatment of this topic
+in the specific context of zeolitic systems.
+
+Consider a molecule undergoing a series of jumps. If the molecule is at 
+position ${\bf r}_0$ and undertakes a jump, the probability of it jumping to 
+the volume ${\rm d}{\bf r}$ around position ${\bf r}$ is given by 
+$P({\bf r}) \, {\rm d}{\bf r}$. The molecule undertakes $N$ jumps during 
+time period 
+$T$. The probability of the molecule making a particular jump during a period $t$ 
+($t {\ll} T$) is $t/T$ and the probability of it not making a particular jump
+is $1 - t/T$. The probability $W_N(n,t)$ 
+of the molecule making $n$ jumps during the period $t$ 
+out of $N$ during the period $T$ is given by
+$$ W_N (n,t) = \Biggl( {t \over T} \Biggr)^n \Biggl(1 -{t \over T} 
+\Biggr)^{N-n} 
+{N! \over n!(N-n)!}. \eqno(2.43) $$
+The mean number of jumps ${\bar n}$ occurring during time $t$ is given by
+$$ {\bar n} = {Nt \over T}. \eqno(2.44) $$
+Substituting (2.44) into (2.43) leads to
+$$\eqalignno{ 
+W_N (n,N) &= {N! \over n!(N-n)!} \Biggl( {{\bar n} \over N} \Biggr)
+\Biggl( 1 - {{\bar n} \over N} \Biggr)^{N-n} \cr
+&= {1 \over n!} N(N-1) \cdots (N-n+1) 
+\Biggl( {{\bar n} \over N} \Biggr)^n \Biggl( 1 - {{\bar n} \over N}
+\Biggr)^{N-n} \cr
+&= {{\bar n}^n \over n!} 1 \Biggl( {1 - {1 \over N}} \Biggr) 
+\Biggl( {1 - {2 \over N}} \Biggr) \cdots 
+\Biggl( {1 - {n-1 \over N}} \Biggr)
+\Biggl( {1 - {{\bar n} \over N}} \Biggr)^{N-n}. & (2.45) \cr
+}$$
+In the limit as $N \to \infty$ with ${\bar n}$ and $n$ remaining fixed, all 
+the factors except the first and last tend to unity. Consequently
+$$\eqalignno{ 
+\lim_{N \to \infty} W_N (n,N) &= W (n,N) \cr 
+&= {n \over n!}^{-n}
+\lim_{N \to \infty} \Biggl( 1 - {{\bar n} \over N} \Biggr)^N \cr
+&= {N^{-n} \over n!} e^{-{\bar n}}. & (2.46) 
+}$$
+$\tau$, the mean time between jumps, is defined by 
+$$\eqalignno{
+\tau &= {t \over {\bar n}} & (2.47) \cr
+&= {T \over N}. & (2.48) \cr
+}$$ 
+Substituting (2.47) and (2.48) into (2.46), it is seen that the jumps are 
+distributed in time according to the Poisson distribution. 
+$$ W (n,t) = \Biggl( {t \over T} \Biggr)^n {e^{- t / \tau} \over n!}. 
+\eqno(2.49) $$ 
+For 
+$t \gg \tau$, this tends to the Gaussian distribution 
+$$ W (n,t) = {1 \over (2 \pi t / \tau)^{1/2}} 
+\exp \Biggl( - {{(n - t / \tau)^2} \over {2t / \tau}} \Biggr) 
+\eqno(2.50) $$ 
+with a mean square width given by 
+$$\eqalignno{ 
+\bigl< ({\bar n} - n)^2 \bigr> &= {\bar n} \cr 
+&= {t \over \tau}. & (2.51) \cr 
+}$$
+For a sufficiently long period of observation, the relative deviation of the
+jump number from the the mean 
+$$ {\bigl< ({\bar n} - n)^2 \bigr>^{1/2} \over {\bar n}} = 
+{1 \over \sqrt{n}}. \eqno(2.52) $$ 
+can be made as small as desired. The probability $P_{\bar n}({\bf r},t)$ 
+of finding a molecule at 
+position ${\bf r}$ at time $t$ (having made a mean number of ${\bar n}$ 
+jumps) given that it was at position ${\bf r}=0$ at time $t=0$ 
+is given by the products of the probability of the molecule undergoing such a
+displacement after $n$ jumps $P_n({\bf r})$ 
+multiplied by the probability of the molecule 
+having made $n$ at time $t$, 
+jumps $W(n,t)$ summed over all the possible number of jumps
+$$ P_{\bar n} ({\bf r},t) = \sum_{n=0}^\infty P_n ({\bf r}) W (n,t). 
+\eqno(2.53) $$
+It should be noted that this expression neglects correlations between the
+direction of successive jumps. If correlations are taken into account, 
+$ P_{\bar n} ({\bf r},t) $ is not separable into two terms because its
+time dependence is a function of the exact history of the diffusing particle.
+
+$A_1$ is defined as the Fourier transform of $P_1$.
+$$\eqalignno{ 
+{\rm F}(P_1) &= A_1 ({\bf k}) \cr 
+&= \int_{-\infty}^{\infty} P_1 ({\bf r}') 
+\exp ({\rm i} {\bf k.r'}) \, {\rm d}{\bf r}' & (2.54) \cr 
+}$$  
+where ${\rm F}$ is the Fourier transform operator and 
+${\bf r}'$ is a dummy variable. 
+$P_2$ is given by the convolution of $P_1$ with itself.
+$$\eqalignno{
+P_2 ({\bf r}) &= \int^\infty_{-\infty} P_1 ({\bf r}') 
+P_1 ({\bf r} - {\bf r}') \, {\rm d}{\bf r}' \cr
+&= P_1 \otimes P_1. & (2.55) \cr 
+}$$
+By extension, 
+$P_n$ is the convolution of $P_1$ with itself $n$ times. Now, the Fourier
+transform of a convolution is the product of the Fourier transforms of the 
+individual terms. 
+$$\eqalignno{ 
+{\rm F}(P_n) &= {\rm F}(P_1 \otimes P_1 \otimes \cdots P_1 \otimes P_1) \cr
+&= ({\rm F}(P_1))^n \cr
+&= A_1^n. & (2.56) \cr
+}$$
+Taking the inverse Fourier transform leads to the expression
+$$ P_n ({\bf r}) = 
+{1 \over (2 \pi)^3} \int^\infty_{-\infty} A_1^n ({\bf k}) 
+\exp (-{\rm i}{\bf k.r}) \, {\rm d}{\bf k}. \eqno(2.57) 
+$$
+Substituting (2.49) and (2.57) in (2.53) gives
+$$\eqalignno{ 
+P_{\bar n} ({\bf r},t) &= \sum_{n=0}^\infty 
+{1 \over (2 \pi)^3} \int^\infty_{-\infty} A_1^n ({\bf k}) 
+\exp (-{\rm i}{\bf k.r}) \, {\rm d}{\bf k} \, {{\bar n} \over n!} 
+\exp (-{\bar n}) \cr
+& = {1 \over (2 \pi)^3} \int^\infty_{-\infty} \exp (-{\rm i}{\bf k.r}) 
+\exp (-{\bar n}) \sum_{n=0}^\infty {A_1^n ({\bf k}) {\bar n}^n \over n!}
+\, {\rm d}{\bf k}. & (2.58) \cr
+}$$
+Noting that 
+$$ \exp (x) = \sum_{n=0}^\infty {x^n \over n!} \eqno(2.59) $$
+leads to 
+$$\eqalignno{
+P_{\bar n} ({\bf r},t) &= {1 \over (2 \pi)^3} \int_{-\infty}^\infty 
+\exp (-{\rm i}{\bf k.r}) 
+\exp (-{\bar n}) \exp (A_1 {\bar n}) \, {\rm d}{\bf k} \cr 
+&= {1 \over (2 \pi)^3} \int_{-\infty}^\infty \exp (-{\rm i}{\bf k.r})
+\exp ({\bar n}(A_1 (k)-1)) \, {\rm d}{\bf k} \cr
+&= {1 \over (2 \pi)^3} \int_{-\infty}^\infty \exp (-{\rm i}{\bf k.r})
+(\exp (A_1 (k)-1))^{\bar n} \, {\rm d}{\bf k}. & (2.60) \cr
+}$$
+$B_{\bar n} ({\bf k})$, the inverse Fourier transform of 
+$P_{\bar n} ({\bf r},t)$, is defined by the expression
+$$ P_{\bar n} ({\bf r},t) = {1 \over (2 \pi)^3} \int_{-\infty}^\infty 
+B_{\bar n} ({\bf k}) \exp (-{\rm i}{\bf k.r}) \, {\rm d}{\bf k}. 
+\eqno(2.61) $$
+By inspection of (2.60) and (2.61)
+$$ B_{\bar n} ({\bf k}) = (\exp (A_1 ({\bf k})-1))^{\bar n}. \eqno(2.62) $$
+When ${\bar n} = 1$
+$$ B_1 ({\bf k}) = \exp (A_1 ({\bf k})-1). \eqno(2.63) $$
+Substituting (2.63) into (2.60) and comparing with (2.61) leads to
+$$ B_{\bar n} ({\bf k}) = B_1^{\bar n} ({\bf k}). \eqno(2.64) $$
+The modified ${\bar n}$-step probability function 
+${\widetilde P}_{\bar n} (\bf r)$ 
+is defined by the expression
+$$ {\widetilde P}_{\bar n} ({\bf r}) = P_{\bar n} ({\bf r} \sqrt{\bar n}) 
+{\bar n}^{3/2}. \eqno(2.65) $$
+This function is a formal mathematical object that does not directly 
+represent a physical quantity. However, it does have certain 
+desirable mathematical properties. In particular, it 
+will tend towards a well-defined limiting form with increasing 
+${\bar n}$ whereas $P_{\bar n}$ broadens continuously. 
+Substituting ${\bf r} \sqrt{\bar n}$
+for ${\bf r}$ in (2.61) and multiplying by ${\bar n}^{3/2}$ leads to 
+$$ {\widetilde P}_{\bar n} ({\bf r}) = {{\bar n}^{3/2} \over (2 \pi)^3} 
+\int^\infty_{-\infty}
+B_1^{\bar n} ({\bf k}) \exp (-{\rm i} {\bf k.r} \sqrt{\bar n}) 
+\, {\rm d}{\bf k}. \eqno(2.66) $$
+Substituting ${\bf k} / \sqrt{\bar n}$ for ${\bf k}$ in (2.66) and comparing 
+the expression with (2.61) gives
+$$ {\widetilde B}_{\bar n} ({\bf k}) = 
+B_1^{\bar n} ({\bf k}/\sqrt{\bar n}). \eqno(2.67) $$ 
+For $n={\bar n}=1$, $W(1,t)=1$ and $P_{{\bar n}=1} ({\bf r},\tau) = 
+P_{n=1} ({\bf r})$.
+Consequently from (2.64)
+$$ {\widetilde B}_{\bar n} ({\bf k}) = \Biggl( \int^{\infty}_{-\infty}
+P_1 ({\bf r}) \exp ({\rm i} {\bf k.r} / \sqrt{\bar n}) 
+\, {\rm d}{\bf r}
+\Biggr)^{\bar n}. \eqno(2.68) $$
+Expanding the exponential term in (2.68) gives
+$$\displaylines{ 
+{\widetilde B}_{\bar n} ({\bf k}) = \Biggl( \int^\infty_{-\infty}
+P_1 ({\bf r}) \, {\rm d}{\bf r} + {{\rm i} \over \sqrt{\bar n}}
+\int_{-\infty}^\infty P_1 ({\bf r}) {\bf k.r} \, {\rm d}{\bf r} \hfill\cr 
+\hfill 
+-{1 \over 2{\bar n}} \int_{-\infty}^\infty P_1 ({\bf r}) ({\bf k.r})^2 \, 
+{\rm d}{\bf r} + {\cal O}({\bar n}^{-3/2}) \Biggr)^{\bar n}. 
+\qquad (2.69) \cr
+}$$
+$P_1({\bf r})$ is a normalised function and for a system at equilibrium it is 
+reasonable to assume that $P_1({\bf r})$ is isotropic so that the second term
+on the right hand side will be zero. Higher order terms tend to zero for large
+${\bar n}$. So
+$$ {\widetilde B}_{\bar n} ({\bf k}) = \Biggl( 1 - {1 \over 2{\bar n}} 
+(k^2_x \bigl< x^2 \bigr> + k^2_y \bigl< y^2 \bigr> + k^2_z \bigl< z^2 \bigl>) 
+\Biggr)^{\bar n} \eqno(2.70) $$ 
+where $\bigl< x^2 \bigr>$, $\bigl< y^2 \bigr>$ and 
+$\bigl< z^2 \bigr>$ are the mean displacements in the $x$, $y$ and $z$ 
+directions. For an isotropic system
+$$ \bigl< x^2 \bigr> = \bigl< y^2 \bigr> = \bigl< z^2 \bigr> = 
+{\bigl< \ell^2 \bigr> \over 3}. \eqno(2.71) $$  
+Substituting (2.71) in (2.70) leads to 
+$$ {\widetilde B}_{\bar n} ({\bf k}) =
+\Biggl( 1 - {{\bf k}^2 \over 2{\bar n}} 
+{\bigl< \ell^2 \bigr> \over 3} \Biggr)^{\bar n}. \eqno(2.72) $$
+Noting from the exponential theorem that
+$\lim_{n \to \infty} (1 + a/n)^n = e^a$
+where $a$ is a constant, then
+$$ \lim_{{\bar n} \to \infty} {\widetilde B}_{\bar n} ({\bf k}) = 
+{\widetilde B} ({\bf k}) = 
+\exp \Biggl( -{\bf k}^2 {\bigl< \ell^2 \bigr> \over 6} \Biggr). \eqno(2.73) $$
+Taking the inverse Fourier transform 
+$$\eqalignno{
+\lim_{{\bar n} \to \infty} {\widetilde P}_{\bar n} ({\bf r}) = 
+{\widetilde P} ({\bf r}) &= 
+{1 \over (2 \pi)^3} \int_{-\infty}^\infty {\tilde B} ({\bf k}) 
+\exp ({\rm i}{\bf k.r}) \, {\rm d}{\bf k} \cr 
+&= {1 \over {(2 \pi { \bigl< \ell^2 \bigr> / 3})^{3/2}}} 
+\exp \Biggl(- {3 r^2 \over 2 \bigl< \ell^2 \bigr>} \Biggr). 
+& (2.74) \cr 
+}$$
+Substituting ${\bf r} / \sqrt{\bar n}$ for ${\bf r}$ and dividing by 
+${\bar n}^{3/2}$ to
+obtain $\lim_{{\bar n} \to \infty} P_{\bar n}({\bf r})$ leads to
+$$\eqalignno{ 
+\lim_{{\bar n} \to \infty} P_{\bar n} ({\bf r}) &= 
+{1 \over {\bar n}^{3/2}} {\widetilde P} 
+\Biggl( {{\bf r} \over \sqrt{\bar n}} \Biggr) \cr
+&= {1 \over ({2 {\bar n} 
+\pi \bigl< \ell^2 \bigr> / 3})^{3/2}} 
+\exp \Biggl({-3 r^2 \over 2{\bar n} \bigl< \ell^2 \bigr> }\Biggr). 
+& (2.75) 
+}$$
+Making the substitution ${\bar n} = t/\tau$ gives
+$$ \lim_{{\bar n} \to \infty} P_{\bar n} ({\bf r}) 
+= {\tau \over ({2t \pi 
+\bigl< \ell^2 \bigr> / 3})^{3/2}} 
+\exp \Biggl({-3 r^2 \tau \over 2t \bigl< \ell^2 \bigr>}\Biggr). 
+\eqno(2.76) $$
+For a system with the boundary conditions that there is a particle at the 
+origin at time $t=0$ and that the normalised concentration (i.e.~the 
+probability of finding a particle per unit volume) is everywhere else 
+uniform, the solution of Fick's second law is 
+$$ P({\bf r},t) = 
+{1 \over {8 (\pi D_t t)^{3/2} }} \exp \Biggl( {-r^2 \over 4 D_t t} \Biggr) 
+\eqno(2.77) $$ where $D_t$ is the tracer diffusion coefficient.
+Comparing (2.76) and (2.77) leads to 
+$$ {3 \tau \over 2 \bigl< \ell^2 \bigr>} = {1 \over 4 D_t}. \eqno (2.78) $$ 
+Rearranging (2.78) gives
+$$ D_t = { \bigl< \ell^2 \bigr> \over 6 \tau}.  \eqno(2.79) $$
+
+In the above derivation, it is assumed that there is no correlation between 
+the directions of successive jumps. For diffusion on a lattice, this will, 
+in general for finite concentrations, 
+not be true. After a molecule has jumped from its original site, 
+the probability that the molecule will jump back to its original site is 
+greater that the probability that the molecule will jump to another site
+because the original site has a greater probability of being empty. The 
+mean square distance moved by the molecules will be less when correlations 
+exist than when they do not. The 
+tracer correaltion function $f_t$ is defined by the expression 
+$$ f_t = {6 \tau \over T} {\bigl< r^2 \bigr> \over \bigl< \ell^2 \bigr>}. 
+\eqno(2.80) $$  
+If there is no correlation between successive jumps ${f_t=1}$. $f_t$ will be 
+a function of concentration. For simple systems, it is possible to calculate
+$f_t$ analytically (LeClaire and Lidiard~1956), while 
+for more complicated systems, $f_t$ can be determined 
+using Monte Carlo simulations. Correlation effects will also be important in 
+diffusion in a fluid phase. A molecule that moves from its original 
+position will have a greater probability of jumping back to a position close 
+to its original 
+one because a gap will have been left in the fluid that will take some time
+to be filled by another molecule.
+\bigskip
+
+\leftline{\twelvess 2.7 Relationship between the chemical and tracer 
+diffusion coefficients}
+{\parindent=0pt
+It is important to distinguish clearly between the chemical diffusion 
+coefficient and the tracer diffusion coefficient. The tracer diffuson 
+coefficient is defined for systems at equilibrium. However, in practical 
+applications where mass transfer is taking place, it is knowledge of the 
+chemical diffusion coefficient that is of greater importance in predicting the 
+behaviour of the system. However, several widely used 
+experimental methods for 
+studying diffusion such as pulsed field gradient nuclear magnetic resonance 
+and incoherent quasielastic neutron scattering provide the tracer diffusion 
+coefficient. Since the same physical mechanisms control the motions of 
+particles in equilibrium and non-equilibrium situations, it should be 
+possible to determine a mathematical relationship between the tracer and 
+chemical diffusion coefficients. Such a relationship is of great practical 
+importance as it allows chemical diffusion coefficient values to be 
+determined 
+from tracer diffusion values.} 
+
+At equilibrium, the 
+probability of a molecule making a jump in a particular direction is 
+uniform.  
+When a chemical potential gradient exists the system is not at equilibrium
+and the probability of a molecule making a jump down the chemical potential 
+gradient (i.e.~in the direction of decreasing 
+chemical potential) is greater than the probability 
+of making a jump up the chemical 
+potential gradient. The molecules will have a mean drift velocity in the 
+direction of decreasing chemical potential. The probability $P$ of a 
+molecule making a jump is given by
+$$ P = P_0 \exp \Biggl( {{\lambda (\partial \mu / \partial \lambda)} 
+\over {2kT}} \Biggr) 
+\eqno(2.81) $$
+where $P_0$ is a normalisation constant, $\lambda$ is the length of the 
+jump attempted and $\bigl({{\partial \mu} \over {\partial \lambda}}\bigr)$ 
+is the rate of change of chemical potential 
+with distance in the direction of the jump. The factor of 2 in the 
+demoninator on the right hand side of the equation arises because the 
+energy barrier that the molecule has to jump is assumed to be located half 
+way between the molecule's current location and its target location. For the
+longest jump length $\lambda_{\rm max}$ 
+in the direction of the chemical potential gradient, 
+the probability of the jump occurring is assumed to be unity. 
+Consequently
+$$ P(\lambda, {\lambda (\partial \mu / \partial \lambda)}) = 
+\exp \Biggl( {{- (\partial \mu / \partial \lambda) (\lambda_{\rm max} -\lambda)}
+\over {2kT}} \Biggr). \eqno(2.82) $$ 
+The drift velocity $\bigl< v \bigr>$ is given by 
+$$ \bigl< v \bigr> = {\bigl< \lambda_i \bigr> \over \tau} \eqno(2.83) $$
+where $\bigl< \lambda_i \bigr>$ is the mean length of the component of the 
+jump vector in the direction of the chemical potential gradient 
+and $\tau$ is the mean time
+between jumps. The mean length of the component of the jump vector in the 
+direction of the chemical potential gradient 
+is related to the jump probabilities by 
+$$ \bigl< \lambda_i \bigr> = 
+{\sum_{i=1}^n \lambda_i P(\lambda_i, 
+(\partial \mu / \partial \lambda)) \over 
+\sum_{i=1}^n P(\lambda_i, (\partial \mu / \partial \lambda))} \eqno(2.84) $$
+where the sums are over all $n$ possible jump vectors, which are assumed to 
+be arranged isotropically in space.
+(2.83) and (2.84) can be combined in an expression for the mobility $M$ 
+$$\eqalignno{ 
+M &= { {\bigl< v \bigr>} \over 
+{\lambda (\partial \mu / \partial \lambda)}}\cr 
+&= {{\sum_{i=1}^n \lambda_i 
+P(\lambda_i, (\partial \mu / \partial \lambda))} \over {\tau 
+{\lambda (\partial \mu / \partial \lambda)} 
+\sum_{i=1}^n P (\lambda_i, (\partial \mu / \partial \lambda))}}. & (2.85) \cr
+}$$
+Now from (2.82)
+$$ \sum_{i=1}^n P(\lambda_i, (\partial \mu / \partial \lambda)) = 
+\sum_{i=1}^n \exp \Biggl( {{- (\partial \mu / \partial \lambda) 
+(\lambda_{\rm max} - \lambda_i)} 
+\over {2kT}} \Biggr). \eqno(2.86) $$
+For small $\Bigl({{\partial \mu} \over {\partial \lambda}}\Bigr)$, 
+expanding the exponential term in (2.86) leads to 
+$$\eqalignno{  
+\sum_{i=1}^n P(\lambda_i, (\partial \mu / \partial \lambda)) &= 
+\sum_{i=1}^n 1 - 
+{{(\partial \mu / \partial \lambda) 
+(\lambda_{\rm max} - \lambda_i}) \over {2kT}} \cr
+&= n \Biggl( 1 - {{(\partial \mu / \partial \lambda) 
+\lambda_{\rm max}} \over {2kT}} \Biggr)
+& (2.87) \cr
+}$$
+since $\sum_{i=1}^n \lambda_i = 0$ for isotropic jump vectors. 
+The mean jump length is given 
+$$\eqalignno{ 
+\sum_{i=1}^n \lambda_i P(\lambda_i, (\partial \mu / \partial \lambda)) &= 
+\sum_{i=1}^n \lambda_i \exp 
+\Biggl( - {{(\partial \mu / \partial \lambda) 
+(\lambda_{\rm max} - \lambda_i)} \over {2kT}} 
+\Biggr) \cr
+&= \sum_{i=1}^n \lambda_i \Biggl( 1 - 
+{{(\partial \mu / \partial \lambda) 
+(\lambda_{\rm max} - \lambda_i)} \over {2kT}} \Biggr) \cr
+&= \sum_{i=1}^n \lambda_i \Biggl( 1 - {{\lambda_{\rm max} 
+(\partial \mu / \partial \lambda)} 
+\over {2kT}} \Biggr) + \sum_{i=1}^n {{\lambda_i^2 
+(\partial \mu / \partial \lambda)} 
+\over {2kT}}.\cr 
+&&{}\hfill(2.88) \cr
+}$$
+From symmetry considerations, 
+the first term on the right hand side of (2.88) is equal to zero. Thus
+$$M = 
+{{\sum_{i=1}^n {{\lambda_i^2 (\partial \mu / \partial \lambda)} / {2kT}}} 
+\over 
+{\tau n {\lambda (\partial \mu / \partial \lambda)}
+\biggl( 1 - {{\lambda_{\rm max} (\partial \mu / \partial \lambda)} / {2kT}} 
+\biggr)}}. 
+\eqno(2.89) $$
+In the limit as $\Bigl({{\partial \mu} \over {\partial \lambda}}\Bigr)$ 
+tends to zero
+$$\eqalignno{ M &= 
+{1 \over \tau n} \sum_{i=1}^n {\lambda_i^2 \over 2 kT} \cr
+&= {{ \bigl< \lambda^2_i \bigr> } \over {2 \tau k T}}. & (2.90) \cr 
+}$$
+At equilibrium, for isotropic jump vectors, the components of 
+the mean jump vector $\ell$ will be the same in all three directions. 
+$\bigl< \lambda_i \bigr>$ will be equal to one of the components. Thus
+$$ \ell^2 = 3 \bigl< \lambda_i^2 \bigr>. \eqno(2.91) $$
+Substituting (2.91) into (2.90) gives
+$$ M = {\ell^2 \over 6 \tau kT}. \eqno(2.92) $$
+This is the Nernst-Einstein equation for the mobility. The expression is an
+approximation. To take account for the
+departures from the predicted behaviour caused by the correlation between the
+motion of molecules $f_M$, the mobility correlation factor is introduced. 
+$$ M = f_M {\ell^2 \over 6 \tau kT}. \eqno(2.93) $$
+Combining (2.79) and (2.80) leads to
+$$ D_t = f_t {\ell^2  \over 6 \tau}. \eqno(2.94) $$
+Consequently 
+$$ M = {f_M \over f_t} {D_t \over kT}. \eqno(2.95) $$
+Substituting into (2.38) leads to 
+$$ D_c = c {f_M \over f_t} {D_t \over kT} 
+\Biggl( {{\partial \mu} \over {\partial c}} \Biggr)_T
+\eqno(2.96) $$
+Rearranging (2.96) gives
+$$ {D_c \over D_t} = {f_M \over f_t} {c \over kT} 
+\Biggl( {{\partial \mu} \over {\partial c}} \Biggr)_T. \eqno(2.97) $$
+$f_M/f_t$ is sometimes referred as Haven's ratio and 
+$\Bigl( {c \over kT} \Bigr) 
+\Bigl({{\partial \mu} \over {\partial c}}\Bigr)_T$ 
+as the thermodynamic factor.
+This equation provides a link between the static and dynamic properties of 
+the system. Haven's ratio can be determined either from theoretical analysis
+for simple situations or from a Monte Carlo simulation. It is usually 
+found that $f_M/f_t$ is close to unity. The thermodynamic
+factor can be determined from the pressure v.~loading isotherm. Thus it is
+possible to use a gravimetric balance to 
+determine both $D_c$ and the thermodynamic factor and thus subsequently 
+$D_t$. Equally, if $D_t$ is determined by some technique and the 
+thermodynamic factor is known, $D_c$ can be found. This is useful as 
+gravimetric measurements of the chemical diffusion coefficient, being subject to
+a number of experimental difficulties (heat transport effects, surface 
+barriers), are often unreliable.
+\vfill\eject

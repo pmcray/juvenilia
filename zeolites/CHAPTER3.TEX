@@ -1,0 +1,550 @@
+\hrule\medskip
+\seventeenss Chapter 3
+\medskip\hrule
+\medskip
+Gravimetry as a probe of zeolitic systems
+\vskip 5cm 
+\leftline{\twelvess 3.1 Types of gravimetric systems}
+\twelverm
+{\parindent=0pt
+McBain~(1932) was the first researcher to use a microbalance to undertake a 
+systematic study of the sorption of gases on a zeolite (chabazite), although 
+some work had been done earlier. A very large 
+number of investigations of both the equilibrium and kinetic 
+properties of such systems have been reported subsequently 
+(Barrer~1978, K{\"a}rger and Ruthven~1992). Two 
+main types of experimental system have been used: constant volume systems 
+and constant pressure systems. Constant volume systems are in practice
+simpler and more 
+straightforward to set up and use. Despite the fact that the data produced by
+them can be somewhat more problematic to analyse than for constant pressure 
+systems, until recently they have been employed in most studies. 
+In a constant volume system (sometimes referred to as a Sievert's method 
+system), a reservoir is attached to the vessel containing
+the sample. The temperature of both the reservoir and the sample vessel will 
+be maintained at a constant value. 
+The sample can be attached to a balance mechanism that can directly 
+measure the change in the mass of the sample as it adsorbs or desorbs gas. 
+The gas pressure in the reservoir can be either higher or 
+lower than in the sample vessel depending on whether or not an
+adsorption or desorption isotherm is to be obtained. When 
+the valve between the reservoir and the sample 
+vessel is opened gas will flow between the two volumes.
+The pressure in the two vessels will quickly equalise. For an adsorption 
+isotherm, the pressure in sample vessel will have increased. The sample 
+will begin to adsorb gas. The pressure in the system will thus decrease. 
+The amount of gas that has been adsorbed can be determined either directly
+by massing the sample or
+from the change in pressure using the ideal gas laws (the volumes of the 
+reservoir and the sample vessel being accurately known). 
+Eventually, the pressure will reach a constant 
+value. The gaseous and sorbed phases will then be in equilibrium,
+the chemical potentials of 
+the two phases being equal. The valve between the reservoir and sample 
+vessel can be closed. Further points on the isotherm can be found by 
+changing the pressure in the reservoir by adding gas from a high pressure 
+source such as a cylinder or removing it using a vacuum pump and then
+repeating the procedure.} 
+
+In a constant pressure system, both the temperature and pressure in the 
+sample vessel are maintained at constant values. This requires a
+rather more elaborate apparatus than for a constant volume system. Advances
+in control electronics and software over recent decades have made such 
+systems practicable. 
+For an adsorption isotherm, the sample
+vessel is opened through a needle valve to an external source of gas. The
+pressure will increase in the sample vessel and the sample will adsorb gas. 
+This will momentarily reduce the pressure. This reduction is detected by 
+the software monitoring the output from the pressure transducer attached to 
+the system. The needle valve is opened to
+allow more gas to enter in order to maintain the pressure at a constant level. 
+For a desorption isotherm, a vacuum pump is used to extract gas from the 
+system. The sample will desorb gas, momentarily increasing the pressure. 
+The software will then open a needle valve connected to the pump, 
+extracting gas. 
+
+The Intelligent Gravimetric Analyser~(IGA) is an example of a 
+computer-controlled ultra-microbalance/constant pressure system. 
+It was originally developed in the 1980s by Michael~J.~Benham at the 
+University of Birmingham for the investigation of metal hydride
+systems (Benham and Ross~1989). 
+The IGA has a number of features that provide it with certain important 
+advantages over other systems available commercially to study sorption. 
+The change in mass with time is constantly monitored. The software 
+controlling the IGA attempts to continuously fit a solution to 
+Fick's second law for the boundary conditions appropriate for the sample
+geometry to this data. When it is determined that the mass change has 
+reached some predetermined fraction of the estimated final equilibrium value
+(usually 95\% or 99\%), the system moves on to the next pressure step. The 
+size of a pressure step is determined from a consideration of the number of 
+points desired for the isotherm and the form of the isotherm already 
+determined. It is conventional in the study of zeolitic systems to plot 
+isotherms with the independent variable, pressure, as the abissca and the  
+dependent variable, loading, as the ordinate. Many isotherms for 
+such systems are rectangular with a 
+steep region at low pressure and a plateau at higher pressure. Ideally, the 
+pressure steps would be such as to produce constant 
+change in loading. In 
+a steep region of an isotherm, the pressure step will thus be small and in a
+flat region relatively larger. In this way, a complete picture of both the 
+kinetic and equilibrium behaviour of the system can be built up more quickly  
+than would be the case if all pressure steps were of equal magnitude.
+\vfill\eject
+\centerline{\epsfysize=9cm \epsffile{iga1b.eps}}
+\centerline{Figure 3.1 Major components of the Intelligent Gravimetric 
+Analyser}
+\vskip 1cm
+\centerline{\epsfysize=10cm \epsffile{iga2b.eps}}
+\centerline{Figure 3.2 The Intelligent Gravimetric Analyser with PC}
+\vfill\eject
+
+\leftline{\twelvess 3.2 Heat transport effects}
+{\parindent=0pt
+The adsorption of gas on a solid is inevitably an exothermic process. 
+In the case of zeolites, particularly 
+for polar molecules such as water, the molar heats of adsorption can be quite 
+high. For example, the molar heat of adsorption for water on
+Na~zeolite~Y is typically ${\sim} 65 \, {\rm kJ mol}^{-1}$, although the 
+quantity is loading dependent and there is tendency for it to decrease as 
+loading increases, indicating that initially the most energetically 
+adsorption sites are occupied. By contrast, the molar heat of adsorption of  
+carbon monoxide on Na~zeolite~Y is somewhat less at 
+${\sim}40 \, {\rm KJ mol}^{-1}$ (Barrer~1978). 
+Nevertheless, a significant amount of heat is evolved in both cases 
+when adsorption takes place. In the first instance, this 
+will cause the temperature of the zeolite crystallite to rise locally. The
+thermal diffusivity for zeolites is several orders of magnitude greater than
+than the matter diffusivity, so temperature differences between regions of 
+the crystallites will be quickly evened out and the whole sample
+can be considered to be isothermal, although at a temperature higher 
+than that of the surrounding gas.  Because diffusion is an activated process,
+the increase in temperature will, in general, lead to an increase in both 
+the chemical and tracer diffusion coefficients. Furthermore, since at a given 
+pressure, an increase in temperature leads to a decrease in the equilibrium
+loading, it is to be expected that the kinetics of the adsorption process 
+will be different from those in systems such as the stoichiometric 
+compound yttrium barium copper oxide were the molar heat of absorption is 
+much lower (Mercer~1997).}
+
+\def\cona{
+\biggl(
+{ -1 - {\alpha{\cal K} \over 2} + {\alpha \over 2D} } 
+\biggr)
+}
+
+\def\conb{
+\biggl(
+{ 1 + {{\cal K} \over D} - {\alpha \over 2D} } 
+\biggr)
+}
+\def\nspace{\nulldelimiterspace=0pt\mathsurround=0pt}
+\def\biggg#1{{\hbox{$\left#1\vbox to 20.5pt{}\right.\nspace$}}}
+\def\bigggl{\mathopen\biggg}
+\def\bigggr{\mathclose\biggg}
+\def\Biggg#1{{\hbox{$\left#1\vbox to 23.5pt{}\right.\nspace$}}}
+\def\Bigggl{\mathopen\Biggg}
+\def\Bigggr{\mathclose\Biggg}
+The time rate of
+change of the temperature of the zeolite is given by the net rate of heat 
+absorption by the sample divided by the heat capacity of the sample. The net
+rate of heat absorption by the sample is given by the rate of heat generation 
+on the sample due to the adsorption of the gas less the rate of heat transport
+away from the sample by the convection, radiation and conduction. The rate of
+heat generation on the sample is given by the rate of mass change multiplied 
+by the specific heat of adsorption of the gas on the zeolite. The chief 
+difficulty is deciding upon the form of the expression for the rate of 
+heat transport. In practice, this is a complicated problem as the 
+contributions of different heat transport mechanisms will vary depending on 
+the particular experimental setup of the IGA. For instance, for a water 
+sorption experiment where pressure will be less than a few tens of millibars,
+the rate of convective transport will be relatively small compared to 
+radiative and conductive transport. At very low pressure 
+(${\ll} 1 \, {\rm mb}$), the mean 
+free path of the gas molecule will become larger than the scale of the 
+IGA tubes and the rate of conductive transport will fall off. Cooling 
+will then be 
+entirely by radiative processes obeying Stefan's law and consequently 
+will be very slow. 
+
+In deriving an analytical expression for time evolution of the temperature 
+of the sample during adsorption, the simplest 
+assumption to make about the rate of heat transport away from the sample is 
+that it is governed by Newton's law of cooling (although this would only be 
+likely to be true at high enough pressure for forced convection to occur). 
+So
+$$
+{{\partial \Delta T} \over {\partial t}} = 
+{1 \over cM} 
+\Biggl( 
+Q_A \biggl({{\partial \Delta m} \over {\partial t}}\biggr) 
+- \kappa \Delta T\Biggr) \eqno(3.1)
+$$
+where $\Delta T$ is the change in the temperature of the sample from that of 
+the temperature $T$ of the 
+gas surrounding the sample, $t$ is the time since the step increase in the
+pressure of the gas, $c$ is the specific heat capacity of the zeolite, $M$ is
+the mass of the zeolite (${M \gg \Delta m}$, the mass of gas adsorbed on the 
+zeolite), $Q_A$ is the specific heat of adsorption of the gas on the zeolite 
+and $\kappa$ is the Newton's law of cooling constant of proportionality for 
+the particular system.
+
+Now, the rate of mass uptake of gas by the sample is proportional to the 
+difference between the mass of gas adsorbed on the zeolite at time $t$ and the
+mass of gas that would be adsorbed on the zeolite if the sample was in 
+equilibrium with the surrounding gas at pressure $P$ and temperature 
+$T + \Delta T$. Thus
+$$
+{{\partial \Delta m} \over {\partial t}} = 
+D \biggl( {\Delta m (P, T +\Delta T)} - {\Delta m (t)} \biggr) \eqno(3.2)
+$$
+where is $D$ is the constant of proportionality. 
+But $\Delta m (P, T + \Delta T)$ can be rewritten in terms of partial 
+derivatives. Then
+$$
+\Delta m (P, T + \Delta T) = 
+{\Biggl( {{\partial \Delta m} \over {\partial P}} \Biggr)_T} {\Delta P} +
+{\Biggl( {{\partial \Delta m} \over {\partial T}} \Biggr)_P} {\Delta T}
+\eqno(3.3) 
+$$
+where $\Delta P$ is the pressure step that occurs at time $t=0$. But 
+$$ {\Delta m_{\infty}} = 
+{\Biggl( {{\partial \Delta m} \over {\partial P}} \Biggr)_T} {\Delta P} 
+\eqno(3.4)
+$$
+where $\Delta m_{\infty}$ is the mass uptake at equilibrium since at 
+equilibrium the temperature of the sample and the surrounding gas will be 
+equal.
+Rewriting (3.2) gives
+$$ {{\partial \Delta m} \over {\partial t}} =
+D \biggl( {\Delta m_\infty} - {\cal A} \Delta T - {\Delta m} \biggr) \eqno(3.5)
+$$
+where ${\cal A} = 
+{\Bigl({{\partial \Delta m} 
+\over {\partial T}}\Bigr)_{\scriptscriptstyle P}}$. Rearranging (3.5) leads to
+$$ \Delta T = 
+{1 \over \cal A} 
+\Biggl( {1 \over D} {{\partial \Delta m} \over {\partial t}} - 
+\Delta m_\infty  + \Delta m \Biggr). \eqno(3.6)
+$$
+Differentiating (3.6) with respect to time gives
+$$ {{\partial \Delta T} \over {\partial t}} = 
+{1 \over \cal A}
+\Biggl( { 1 \over D} {{\partial ^2 \Delta m} \over {\partial t^2}} +
+{{\partial \Delta m} \over {\partial t}} \Biggr). \eqno(3.7)
+$$
+Substituting (3.6) and (3.7) into (3.1) gives 
+$$ 
+{1 \over \cal A}
+\Biggl( { 1 \over D} {{\partial ^2 \Delta m} \over {\partial t^2}} +
+{{\partial \Delta m} \over {\partial t}} \Biggr) =
+{1 \over cM} 
+\Biggl( Q_A \Biggl({{\partial \Delta m} \over {\partial t}} \Biggr) 
+- {\kappa \over \cal A} 
+\Biggl( {1 \over D} {{\partial \Delta m} \over {\partial t}} - 
+\Delta m_\infty + \Delta m \Biggr) \Biggr). \eqno(3.8)
+$$
+Rearranging (3.8) gives
+$$
+{{\partial^2 \Delta m} \over{\partial t^2}} +
+\Biggl( {D + {\kappa \over cM} - { {D {\cal A} Q_A} \over cM}
+\Biggr) 
+{{\partial \Delta m} \over {\partial t}} + 
+{{D \kappa} \over {cM}} \Delta m} =     
+{{D \kappa} \over {cM}} \Delta m_\infty. \eqno(3.9)
+$$
+The particular solution of this differential equation is 
+$\Delta m = \Delta m_\infty$. In order to obtain the homogeneous solution, it
+is necessary to solve the equation
+$$ {{\partial^2 \Delta m} \over {\partial t^2}} + 
+\alpha {{\partial \Delta m} \over {\partial t}} + \beta = 0, \eqno(3.10)
+$$
+where 
+$\alpha = 
+\Bigl({D + {\kappa \over cM} - { {D {\cal A} Q_A} \over cM}}
+\Bigr)$ and  
+$\beta = D \kappa / cM$. The solution to (3.10) is 
+$$\Delta m =
+\exp \Biggl( - {{\alpha} \over 2} t \Biggr)
+\Biggl(
+A\,{\exp \Biggl( {{\sqrt {\alpha^2 - 4\beta}} \over 2} \Biggr) t } +
+B\,{\exp \Biggl( - {{\sqrt {\alpha^2 - 4\beta}} \over 2} \Biggr) t } 
+\Biggr) \eqno(3.11)
+$$
+where $A$ and $B$ are constants. It is to be expected that the mass of gas 
+adsorbed on the sample will relax to its equilibrium value without 
+oscillating. This requires $\alpha^2 - 4\beta > 0$. $\beta > 0$ and in order 
+for the solution not to go to infinity as $t \to \infty$.
+$ \alpha > \sqrt {\alpha^2 - 4\beta}$.
+So the complete solution of (3.9) has the form 
+$$
+\Delta m = \Delta m_\infty +
+\exp \biggl( - {{\alpha} \over 2} t \biggr)
+\Biggl(
+A\,{\exp \biggl( {{\sqrt {\alpha^2 - 4\beta}} \over 2} \biggr) t } +
+B\,{\exp \biggl( - {{\sqrt {\alpha^2 - 4\beta}} \over 2} \biggr) t } 
+\Biggr). \eqno(3.12)
+$$
+At $t=0$, $\Delta m = 0$. Consequently
+$$ 0 = \Delta m_\infty + A + B \eqno(3.13) $$ and thus
+$$ B = - \Delta m_\infty - A. \eqno(3.14) $$
+Letting ${\cal K} = {\sqrt {\alpha^2 - 4\beta} \over 2}$ and substituting 
+(3.12) and (3.14) into (3.6) gives
+$$
+\displaylines{
+\qquad
+\Delta T = {1 \over \cal A} \exp \Biggl(-{{\alpha}\over{2}} t \Biggr)
+\Biggl( 
+\Biggl( - {{\alpha} \over 2D} + {{\cal K} \over D} + 1
+\Biggr)
+A \exp ({\cal K} t ) 
+\hfill\cr
+\hfill {}- 
+\Biggl(
+-{{\alpha} \over 2D} -
+{{\cal K} \over D} + 1
+\Biggr)
+(\Delta m_\infty + A) \exp ( - {\cal K} t )
+\Biggr). \qquad (3.15) \cr
+}
+$$
+At $t=0$, $\Delta T=0$. So
+$$
+A = \Biggl(
+{{- \alpha - 2 {\cal K} + 2D} 
+\over 
+{4 {\cal K}}} 
+\Biggr)
+\Delta m_\infty. 
+\eqno(3.16)
+$$
+Substituting into (3.14) gives
+$$
+B = \Biggl(
+{{\alpha - 2 {\cal K} - 2D}
+\over 
+{4{\cal K}}} \Biggr)
+\Delta m_\infty. \eqno(3.17)
+$$
+The variation of the mass of gas adsorbed on the zeolite with time is thus 
+given by
+$$\displaylines{
+\qquad
+\Delta m = \Delta m_\infty \Biggl( 1 +
+\exp \Biggl( - {{\alpha} \over 2} t \Biggr)
+\Biggl(
+\Biggl(
+{{- \alpha - 2 {\cal K} + 2D} 
+\over 
+{4 {\cal K}}} 
+\Biggr)
+{\exp ({\cal K} t)} \hfill\cr
+\hfill{}+
+\Biggl(
+{{\alpha - 2 {\cal K} - 2D} 
+\over 
+{4 {\cal K}}} 
+\Biggr)
+{\exp (-{\cal K} t)} 
+\Biggr)
+\Biggr). \qquad (3.18) \cr
+}$$
+The variation of the temperature of the sample with time is given by
+$$\displaylines{
+\qquad
+\Delta T = {1 \over {\cal A}} \exp \Biggl( - {\alpha \over 2} t \Biggr)
+\Biggl( \Biggl( {- \alpha \over 2D} + 1 + {{\cal K} \over D} \Biggr)
+\Biggl( {-\alpha \over 2 {\cal K}} - 1 + {D \over {\cal K}} \Biggr) 
+\exp ({\cal K}t)\cr 
+{}+
+\Biggl( \Biggl( {- \alpha \over 2D} + 1 - {{\cal K} \over D} \Biggr)
+\Biggl( {\alpha \over 2 {\cal K}} - 1 - {D \over {\cal K}} \Biggr) 
+\exp ({\cal K}t)
+\qquad (3.19) \cr
+}$$
+which simplifies to give
+$$
+\Delta T = 
+{1 \over {2 {\cal A}}}
+\exp \Biggl(-{{\alpha}\over{2}} t \Biggr)
+\Biggl( 
+{\alpha^2 \over {4 D {\cal K}}} - {\alpha \over {\cal K}} + 
+{D \over {\cal K}} - {{\cal K} \over D}
+\Biggr)
+\sinh({\cal K} t) 
+\eqno(3.20)
+$$
+The time evolution of the temperature then has the form of an exponentially
+damped hyperbolic sine function, which seems intuitively reasonable. 
+The temperature rise is found not to be a function of the change in mass.
+Consequently, the temperature rise will be the same for a small pressure
+step (and thus a small change in mass) as for a large pressure step and the
+kinetics data for small pressure steps will be equally distorted as 
+those for large pressure steps. The time 
+$t_{\rm max}$ taken for the sample to reach its maximum temperature is 
+given by 
+$$ t_{\rm max} = {1 \over {\cal K}} \tanh^{-1} {2 {\cal K} \over \alpha}.
+\eqno(3.21) $$
+In the limit of a large sample, the maximum temperature rise will be zero, 
+but in other cases, it is difficult to estimate $t_{\rm max}$ because 
+$\kappa$, the Newton's law of cooling constant for the system is not 
+known from fundamental considerations. It will depend upon the size and 
+nature of the crystallites and the manner in which gas flows over them among 
+other factors. It could be determined empirically. 
+The large temperature rise and the time scale over which it occurs will have 
+a significant effect on the kinetics of the adsorption process. The time 
+taken to reach equilibrium will be much longer than it would be if 
+there was no heat 
+transport effect. The value of the chemical diffusion coefficient will 
+appear to be smaller than its true value. This is one reason for the 
+discrepencies noted between diffusion coefficients measured by different 
+methods. There are a possible number of ways attempting to reduce the 
+magnitude of the heat transport effect on the sorption kinetics such as  
+increasing the surface area of the sample exposed to the gas and using a
+carrier gas such as helium to increase the rate of heat loss.
+
+Chihara, Suzuki and Kawazoe~(1976) developed an equivalent analysis of the 
+above problem starting from the same assumptions. 
+Ruthven, Lee and Yucel~(1980) extended the work by taking into account the  
+effect of the diffusion of the adsorbed matter away from the surface through 
+spherical crystallites, Brunovsk{\'a} {\it et al\/}~(1978) derived 
+coupled strongly 
+non-linear equations for the heat and mass balances associated with the 
+non-isothermal absorption of gas on a single particle.
+\bigskip
+
+\leftline{\twelvess 3.3 Kinetics of sorption}
+{\parindent=0pt
+The simplest assumption is to assume that the sample consists of spherical 
+crystallites of uniform radius. For a constant pressure system such as the 
+IGA, the concentation at the surface of the crystallite of radius $r$ 
+can be taken as constant and, assuming that the chemical diffusion $D_c$ is  
+constant, Fick's second law can be solved with the 
+appropriate boundary conditions (Crank~1975) to give
+$$ \Delta m(t) = \Delta m_{\infty} \Biggl( 1 - {6 \over \pi^2} 
+\sum_{n=1}^{\infty} {1 \over n^2}
+\exp ( \Biggl(- {{n^2 \pi^2 D_c t} \over {r^2}} \Biggr) \Biggr).
+\eqno(3.21)
+$$
+However, in practice, a number of complications arise. Many  
+zeolite crystallites are better described as cubical (see the 
+photographs of Na~zeolite~Y crystalites obtained using a scanning electron 
+microscope in Mercer~(1993)). Fick's second law 
+can be solved for this situation to give a rather more complicated 
+expression for a cube of edge length $2a$.
+$$\displaylines{ 
+\qquad \Delta m(t) = \Delta m_{\infty} \Biggl( 1 - {512 \over \pi^6} 
+\sum_{l=1}^{\infty} \sum_{m=1}^{\infty} \sum_{n=1}^{\infty} 
+{1 \over (2l-1)^2 (2m-1)^2 (2n-1)^2} \hfill \cr
+\hfill {}\times
+\exp \Biggl(- {{D_c t} \over {4 \pi a^2}} 
+((2l-1)^2 + (2m-1)^2 + (2n-1)^2)\Biggr) \Biggr). \qquad (3.22) \cr
+}$$
+It should be noted that a considerable number of terms must be considered in 
+the above expressions to ensure that they have converged. In practice, it is
+usually found sufficient to replace $\infty$ in the upper bound of the 
+summations by a value of $10$.
+Furthermore, neither the sample size nor shape will be uniform. 
+Zeolite crystallites are conglomerations of smaller units and thus can be
+thought of as fractal solids with complex irregular shapes and sizes 
+typically in the range 5--$50 \, \mu{\rm m}$. It is usually not possible 
+to solve Fick's second law analytically for such situations. For the 
+situation of crystallites of fixed shape, but known size distribution, 
+numerical solutions of the equation are possible. These expressions apply 
+equally to both adsorption and desorption processes. 
+In the case of desorption, 
+$\Delta m(t)$ and $\Delta m_\infty$ will be negative.}
+
+Sorption kinetics are often found to be described by Avrami model 
+(Benham and Ross~1989) 
+$$ \Delta m(t) = m_\infty (1 - \exp (-kt^x)) \eqno(3.23) $$ 
+where $k$ and $x$ are constants. The value of $x$ is often taken as unity. 
+This expression is of particular value if the data at short time is 
+unreliable. If sorption is fast, it is possible for the sample mass to 
+change significantly while the pressure step is taking place (a process that 
+usually takes a few tens of seconds) and before the 
+new equilibrium pressure is established. In this situation, any 
+characteristic values for the system must be obtained from 
+the long time kinetics data. A more general expression for the mass change is
+$$ \Delta m(t) = m_\infty \Biggl(1 - A \sum_i^N B_i \exp \
+\Biggl(- {t \over \tau C_i} \Biggr) \Biggr) \eqno(3.24) $$
+where $A$, $B_i$, $C_i$ are constants and 
+the characteristic timescale for the process $\tau$ will be related 
+to $D_c$ by an expression of the form 
+$$ D_c = {b a^2 \over \tau} \eqno(3.25) $$
+where $a$ is the mean size of the crystallites and $b$ is a constant, 
+typically of order unity, 
+that will depend upon the shape and size distribution of the crystallites.
+
+For the situation where the sample cannot be considered isothermal during 
+the sorption process, the 
+kinetics of the system will diverge significantly from the ideal behaviour. 
+An analogous expression to (3.24) can be used to fit the kinetics data
+$$ m(t) = m_\infty \Biggl(1 - A \sum_i^N B_i 
+\exp \Biggl(- {t \over \tau_{\rm eff} C_i} \Biggr) 
+\Biggr). \eqno(3.26) $$ 
+It is desired to obtain a relationship between $\tau_{\rm eff}$ and
+$\tau$ in terms of other factors that can be independently measured and thus 
+be able to find $D_c$ from non-isothermal kinetics data. In general, it will 
+be necessary to solve Fick's second 
+law for the system numerically as analytical solutions are only available for
+certain sets of assumptions. An advantage of obtaining a numerical 
+solution is that more realistic conditions (crystallite shape, form of heat 
+transport away from crystallite) can be dealt with. 
+The form of the method can be most
+easily visualised for a sample composed of 
+uniform spheres. The time rate of change of the mass of the sample 
+is measured directly by the IGA.
+Therefore, the matter current density across the external surface of
+the crystallites can be found. The sphere is divided into a large number of
+concentric shells. The thickness of each shell will be small compared to the
+radius of the sphere. Before each pressure step, the concentration 
+of sorbed molecules through the crystallite will be uniform. For the 
+numerical solution of Fick's second law, 
+the evolution of the system is studied 
+in a number of short time steps. The length of the step is such that the 
+mean distance moved by a molecule for the expected diffusion coefficient 
+will be much less than the thickness of the shell. In the first 
+time step after the change in pressure, the concentration of the sorbed gas 
+in the outermost shell is assumed to increase to the final equilibrium 
+value. This value is known from the equilibrium data. The behaviour with time 
+of the system can now be determined. For the second time step, the temperature
+of the crystallite 
+will have increased because of the heat released by the adsorption of the 
+molecules in the first time step. The new temperature for the second
+time step can be found from equation~(3.20). A concentration gradient 
+exists between the outermost shell (shell~1) and the next outermost shell 
+(shell~2). Consequently, matter will flow from shell 1 to shell 2 according to 
+Fick's first law. The concentration of sorbed gas in
+the outer shell will then change instantaneously to the equilibrium value for 
+the particular pressure above the crystallite and the instantaneous 
+temperature of the crystallite. The difference between the net change in the 
+concentration of gas in shell 1 and the change due to matter flowing into 
+shell 2 gives the change in mass for the crystallite for that time step. 
+This will determine the change in temperature of the crystallite for the 
+next time step. In this time step, there will now be a concentration gradient 
+between shells 2 and 3. Matter will therefore flow between the shells. 
+After $n$ time steps, each shell will have a (slightly) different 
+concentration from its two immediate neighbours. Therefore, there will be 
+a flow from 
+the external surface towards the centre of the crystallite. $D_c$ is a 
+function of both concentration and temperature. For small changes in 
+concentration, the concentration dependency of $D_c$ can be neglected 
+and the mean 
+value of $D_c$ for the mean concentration is found. More importantly, 
+$D_c$ is a strong function of temperature. Typically, it is considered to be
+an activated process of the form 
+$$ D_c (n,T) = D_0 (n) \exp \Biggl(-{{E_a} \over {RT}} \Biggr) \eqno(3.27) $$
+where $n$ is the mean number of molecules sorbed per unit cell and 
+$E_a$ is the activation energy. 
+Eventually, 
+after a large number of time steps, the mass of gas adsorbed on the 
+crystallite will approach its equilibrium value. By adjusting in a systematic 
+manner the values of $D_0$ and $E_a$, it is possible to find the set of 
+values that provides the best fit to the kinetics data. 
+To a first approximation, $E_a$ can be assumed not to be a function of 
+concentration and to have the same value for the family of isotherms. This 
+places quite a severe restraint on 
+the possible value of $E_a$ and also allows 
+$D_0(n)$ to be obtained with more confidence.
+\vfill\eject
+

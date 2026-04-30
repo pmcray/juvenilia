@@ -1,0 +1,135 @@
+\hrule\medskip
+\seventeenss Chapter 9
+\medskip\hrule
+\medskip
+Conclusions and directions for future work
+\vskip 5cm 
+\twelverm
+\leftline{\twelvess 9.1 Conclusions}
+{\parindent=0pt
+A number of experimental and computational techniques have been used in the 
+work presented in this thesis that 
+can throw light on long standing areas of debate
+in zeolitic science. There has been an ongoing controversy 
+about discrepencies between values of diffusion coefficient obtained by 
+different experimental methods (K{\"a}rger and Ruthven~1992). Some of 
+these discrepencies arise because of a failure to carefully distinguish 
+between the tracer and chemical diffusion coefficients, as has been done in 
+this thesis. The chemical diffusion coefficient will always be greater than 
+the tracer diffusion coefficient by a up to 
+factor of 10 or more. Furthermore,  
+the concentration dependence of the ratio of the two diffusion coefficients
+can be expected to be complicated. Because the ratio of the 
+chemical diffusion coefficient to the tracer diffusion coefficient 
+can be found from the gradient of the isotherm, 
+it is possible to deduce both the chemical and tracer diffusion coefficients 
+from gravimetric methods, although this is difficult, in practice, because 
+of heat transport and surface effects on the sorption kinetics. 
+Quasielastic neutron scattering can be used to determine both the chemical 
+and tracer diffusion coefficients. The possibility of using QENS to 
+study co-diffusion of gases in a zeolites has been demonstrated. 
+A novel form of dynamic Monte Carlo model
+has been developed that allows both kinetic and equilibrium properties 
+of the system to be predicted simultaneously. Its results are in qualitative  
+agreement with experimental data. This provides a valuable bridge 
+between traditional Metropolis {\it et al\/} algorithm grand canonical 
+Monte Carlo simulations and molecular dynamics simulations.
+Both gravimetric and neutron diffraction techniques have been used to study 
+the structure of the sorbed phases in zeolites.} 
+
+Future development of these techniques will allow many of the outstanding 
+problems in zeolitic science to be resolved. 
+In particular, the dynamic Monte Carlo 
+simulations have great potential in predicting the properties of practical
+zeolitic system on size and time scales not 
+feasible with other methods and there is 
+the distinct possibility of the technique finding commercial 
+application in the future.
+
+The main conclusions of this thesis are:
+
+(a) the dynamic Monte Carlo method can be used to simulate the 
+sorption and diffusion of gases on zeolites such as A~and Y~zeolites. The
+equilibrium and kinetic properties predicted for such systems are in agreement
+with the types of behaviour observed empirically. In particular, the 
+concentration dependence of the tracer and chemical diffusion coefficients can
+be reproduced.
+
+(b) In the temperature range 100--190$^\circ$C, water sorbed on 
+Na~zeolite~Y undergoes a phase change from a state consisting of molecules 
+sorbed on fixed sites to a mobile fluid-like phase. This phase change 
+occurs at lower pressure on desorption because of the change in the 
+internal structure of the zeolite caused by the shift in the position of 
+the cations. Such phase changes appear to be characteristic of many zeolitic 
+systems.
+
+(c) The co-diffusion of water in the presence of methane in Na~zeolite~Y 
+has been studied using incoherent quasielastic neutron scattering for a range 
+of temperatures and pressures of methane. The motion of 
+the water molecules can be separated into three components, a fast  
+component for short range diffusion in the zeolite cage, a slower component 
+for long range diffusion within the crystallite and a rotational component. 
+The temperature and pressure dependence of these components is rather 
+complicated. The rotational diffusion was seen to be an activated process. 
+Using deuterated methane, a lower limit was placed on the chemical diffusion 
+coefficient of methane in Na~zeolite~Y. The feasibility of 
+measuring the tracer diffusion coefficient of water in CaNa~zeolite~A
+using neutron spin-echo spectroscopy at low $Q$ was demonstrated.
+
+(d) Evidence for the increasing delocalisation of methane molecules in the
+cage of Na~zeolite~Y has been found from neutron diffraction data. This is 
+in agreement with Metropolis {\it et al\/} algorithm simulations of such 
+systems and earlier neutron scattering experiments. 
+Evidence of the change from a fixed to a mobile phase for water 
+sorbed on CaNa~zeolite~A and Na~zeolite~Y was observed. 
+As expected, shifts in the positions of cations were measured. 
+\bigskip
+
+\leftline{\twelvess 9.2 Directions for future work}
+{\parindent=0pt
+The dynamic Monte Carlo method provides a very useful bridge between 
+molecular dynamics and static Metropolis {\it et al\/} simulations of 
+zeolitic systems. The existing simulation can be extended in many ways. 
+A version for the tetrahedral lattice of Y~zeolites has already been 
+written. A particular useful improvement would be use cyclical boundary 
+conditions once the system has reached equilibrium as this would allow a more 
+accurate determination of the tracer diffusion coefficient and correlation 
+factor. There are also a number of ways in which the interaction between 
+the sorbed molecules could be modelled more realistically. However, such 
+extensions would tend to slow the program down. In order to speed up the 
+program and allow larger crystallites to be dealt with, thought needs to be 
+given to the possibility of parallelising the code. In the existing 
+simulation, the sorption of a molecule anywhere on the crystallite will 
+change the net rate for all processes. It might be possible to devise some  
+scheme whereby the crystallite is divided into small regions, each with its 
+own net rate. It might also be able to find a more efficient way of 
+searching through the possible processes to determine which one occurs during
+a particular Monte Carlo cycle.}
+
+Further IGA measurements of the sorption of both hydrogenated and deuterated
+water on A~and Y~zeolites for a range of temperatures from 0--200$^\circ$C
+should be undertaken. 
+It is possible to measure the change in the temperature of the sample on 
+sorption and this knowledge could be taken into account in interpreting the 
+kinetics data. It 
+would be of great interest to compare these results with those of the 
+dynamic Monte Carlo simulations and coherent and incoherent QENS. A 
+nunber of ways of
+reducing the influence of the heat transport effect on the kinetics 
+measurements made with IGA allowing determination of $D_c$ values (and thus 
+$D_t$ values as the ratio of the two diffusion coefficients can be found 
+from the isotherm) could be employed such as increasing the surface area of  
+the sample by spreading it out or increasing the rate of heat transport 
+away from the sample by using a carrier gas. Helium has been used for this
+purpose in metal hydride systems and might be suitable for use with 
+zeolites as it will not be strongly adsorbed. An alternative would be to use 
+a large molecule that cannot penetrate the zeolite. 
+
+As demonstrated by the the IN11 experiment, it should be possible to use 
+IRIS to measure both $D_t$ and $D_c$ for water in CaNa~zeolite~A at 
+elevated temperatures and also in Na~zeolite~Y. It would be useful to 
+compare these with further IN11 measurements (both incoherent and coherent) 
+that can be made at lower $Q$. A further possibility is to 
+simultaneously measure co-diffusion for two components with similar 
+diffusion coefficients such as water and methanol.
+\vfill\eject

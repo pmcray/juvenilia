@@ -1,0 +1,737 @@
+\hrule\medskip
+\seventeenss Chapter 6
+\medskip\hrule
+\medskip
+\leftline{\hskip 25pt Gravimetric study of the sorption and diffusion of} 
+\leftline{\hskip 25pt water on Na zeolite Y}
+\vskip 5cm 
+\twelverm
+\leftline{\twelvess 6.1 Experimental method}
+{\parindent=0pt
+The IGA was used to study the kinetic and equilibrium properties of the
+adsorption and desorption of water on 
+Na~zeolite~Y. The zeolite powder 
+was obtained commercially from Aldritch Chemicals 
+Inc. The notional range of diameters of the 
+crystallites was 5--10$\mu {\rm m}$. A small, thin-walled, 
+spherical bulb made from inert (i.e.~non-water adsorbing) glass 
+was weighed on a laboratory balance. The sample was
+placed in the bulb and the combined bulb plus sample weighed. 
+This allowed the wet mass of the sample to be determined. 
+Because of the hydrophyllic nature of zeolites, it is to be expected that 
+the sample will have sorbed a significant amount of water.
+The bulb was then hung from the gold
+chain attached to sample arm of the IGA. The tare was adjusted both 
+electronically and by adding 
+pieces of gold and aluminium wire 
+until the sample and tare sides were balanced.
+The IGA was then sealed using copper gaskets. The sample was outgassed at low
+pressure (${<}0.1 \, {\rm mb}$) for 
+48 hours at $300^\circ{\rm C}$ using a laboratory furnace. The sample mass 
+was observed to decline and eventually reach an equilibrium value, the dry 
+mass of the sample, as water was desorbed. Under the 
+control of the
+IGA software, a series of isotherms were then taken. The desired 
+kinetic and equilibrium data were then extracted as ASCII files using the 
+IGA software for analysis.}
+\vfill\eject
+
+\leftline{\twelvess 6.2 Buoyancy effect}
+{\parindent=0pt
+When a sample is placed on the IGA, 
+the mass of the sample plus bulb will, in general, 
+not be exactly equal to that of
+the tare. There will be a net moment acting on the balance pivot that will
+cause the balance to tip in one direction. This is counteracted by an 
+electronic tare. A current passes through a loop and interacts with a magnetic 
+field produced by an electromagnet. A couple arises that restores the 
+equilibrium of the balance head. Likewise when the sample adsorbs or 
+desorbs gas, its mass changes. The net moment acting at the pivot will no 
+longer be zero and the balance head will tip. 
+This movement of the balance head 
+partially blocks the line of sight from a small light source 
+to a photosensitive diode. 
+The current in the loop is then adjusted by the IGA software using a negative 
+feedback loop. The change in the current in the loop produces a
+change in the net moment acting 
+on the pivot causing the balance head to tend to 
+move back to its original position where the diode is not obscured by the 
+balance head. The
+size of the change in current required to restore the balance head to its 
+original position is proportional to the difference in mass between the 
+sample and bulb and the tare. The IGA therefore measures relative masses 
+rather than absolute ones.} 
+
+When the balance is intitally set up
+$$ C_s = C_t + C_e \eqno(6.1) $$
+where $C_s$ is the couple acting on the balance due to the sample and bulb,
+$C_t$ is the couple due to the physical tare and $C_e$ is the couple due to
+the magnetic tare. After the sample has gained or lost mass
+$$\eqalignno{C_s + C_c &= C_t + C_e + C_I \cr
+C_c &= C_I & (6.2) \cr
+}$$
+where $C_c$ is the change in couple due to the change in mass of the sample
+and $C_I$ is the additional couple due to the change in the current flowing 
+in the loop. At equilibrium, the net moment about the balance pivot is zero. 
+Assuming that both the sample and tare are attached to the balance arm 
+at the same distance from the pivot, this will occur when 
+$$ \rho_s V_s g - \rho_g V_s g = \rho_t V_t g - \rho_g V_t g + F_t 
+\eqno(6.3) $$
+where $\rho_s$, $\rho_t$, $\rho_g$ are the mean density of the sample 
+(including bulb), the mean density of the tare and the density of the gas,
+$V_s$, $V_t$ are the volume of the sample 
+(including bulb) and the mean volume of the tare, $F_t$ is the effective 
+force due to the electronic tare and $g$ is the gravitational field 
+strength. 
+The density of the sorbed gas is assumed to be the same 
+as in the gaseous phase.
+When the zeolite adsorbs water, its mass will increase, the 
+balance arm will tilt and the current flowing in the loop will increase 
+in order to restore the equilibrium. If a mass $m_w$ of water is adsorbed, 
+then the measured mass reading $m$ 
+will be given by 
+$$ m = m_w + (V_s - V_t) \rho_g - (\rho_s V_s - \rho_t V_t) + {F_t \over g}. 
+\eqno(6.4) $$
+Ideally, the tare would consist of an inert (non-water adsorbing) 
+substance with the same density as the mean density of the sample plus bulb.
+In this case, $V_s = V_t$ and $\rho_s = \rho_t$. Consequently $F_t = 0$ and
+so $m = m_w$. 
+However, in practice, no such substance is available. Now
+$$ \rho_g = {\mu P \over RT} \eqno(6.5) $$
+where $\mu$ is the molar mass, $P$ is the pressure, $R$ is the
+molar gas constant and $T$ is the temperature. $\rho_s V_s - \rho_t V_t$ 
+can be taken as constant with pressure and temperature. Therefore, 
+if the tare
+is adjusted so that 
+$ F_t = \rho_s V_s - \rho_t V_t $, 
+$$ m = m_w + (V_s - V_t) {\mu P \over RT} \eqno(6.6) $$
+where $ (V_s - V_t) {\mu P \over RT} $ is the buoyancy correction, the error
+in the mass reading caused by the difference in the bouyancy of the sample 
+and tare. If the 
+mass of both the dry sample and tare is $200 \, {\rm mg}$, $\rho_s = 1.5 \,
+{\rm g} \, {\rm cm}^{-3}$, $\rho_t = 10.0 \, {\rm g} \, {\rm cm}^{-3}$, 
+$\mu = 18 \,
+{\rm kg} \, {\rm mol}^{-1}$, 
+$P = 15 \, {\rm mb}$ and $T = 150^\circ {\rm C}$, then the
+buoyancy correction is $0.87 \, \mu{\rm g}$. This compares to the mass 
+resolution of the IGA of $1 \, \mu{\rm g}$. Therefore, for water sorption
+experiments at elevated temperatures, the buoyancy correction is sufficiently
+small compared to the resolution of the instrument that it can be neglected.
+Water can be treated as an ideal gas in this situation 
+as the pressure is only a 
+small fraction (${<}1$\%) of the saturated vapour pressure at the 
+particular pressure.
+However, this would not be the case for experiments carried out at higher 
+pressure (several bars) such as the sorption of methane on zeolites.
+\bigskip
+
+\leftline{\twelvess 6.3 Adsorption and desorption isotherms}
+{\parindent=0pt
+Adsorption and desorption isotherms were obtained for temperatures in the 
+range 100--190$^\circ$C. The sample was heated by a
+laboratory furnace. The maximum vapour pressure of water 
+used was ${\sim}30 \, {\rm mb}$. In order                          
+to protect its electronics, only a small
+part of the IGA can be heated to high temperature. Much of the pipework was 
+at a temperature of ${\sim}40^\circ {\rm C}$ (the temperature at which the cabinet is 
+thermostatically maintained) or lower. Higher water vapour pressures could 
+not be used as this would have lead to water condensing on the inside of 
+pipes.}
+
+The measured uptake of water by the sample (the measured mass of the sample 
+less the dry mass) was converted to the number of water molecules per
+cage by subtracting the mass of the dry zeolite after outgassing from the
+equilibrium mass reading for each point on the isotherm, dividing this 
+value by the mass of a water molecule to give the total number of water 
+molecules sorbed, then dividing 
+this value by the number of cages in the sample,
+found from dry mass of the zeolite divided 
+by the mass per pseudo-unit cell of the zeolite determined from its 
+chemical formula.
+
+The isotherms are shown in figures 6.1--6.10. 
+Technical problems with IGA occurred when the
+$150^\circ {\rm C}$ isotherm was being obtained and thus the data for this 
+temperature should be treated with caution. Significant hysteresis was 
+observed in all cases, with the adsorption and desorption isotherms 
+coinciding at low pressure. 
+%\vfill\eject
+
+\centerline{\epsffile{pn190.ps}}
+\centerline{Figure 6.1 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 190$^\circ$C}
+%\vskip 2cm
+\vfill\eject
+\centerline{\epsffile{pn180.ps}}
+\centerline{Figure 6.2 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 180$^\circ$C}
+%\vfill\eject
+\vskip 2cm
+\centerline{\epsffile{pn170.ps}}
+\centerline{Figure 6.3 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 170$^\circ$C}
+%\vskip 2cm
+\vfill\eject
+\centerline{\epsffile{pn160.ps}}
+\centerline{Figure 6.4 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 160$^\circ$C}
+\vskip 2cm
+%\vfill\eject
+\centerline{\epsffile{pn150.ps}}
+\centerline{Figure 6.5 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 150$^\circ$C}
+\vfill\eject
+%\vskip 2cm
+\centerline{\epsffile{newfit.ps}}
+\centerline{Figure 6.6 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 140$^\circ$C} 
+\centerline{(showing `linear-exponential' model fit)}
+\vskip 1.475cm
+%\vfill\eject
+\centerline{\epsffile{pn130.ps}}
+\centerline{Figure 6.7 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 130$^\circ$C}
+\vfill\eject
+%\vskip 2cm
+\centerline{\epsffile{pn120.ps}}
+\centerline{Figure 6.8 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 120$^\circ$C}
+\vskip 2cm
+%\vfill\eject
+\centerline{\epsffile{pn115.ps}}
+\centerline{Figure 6.9 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 115$^\circ$C}
+\vfill\eject
+%\vskip 2cm
+\centerline{\epsffile{pn110.ps}}
+\centerline{Figure 6.10 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 110$^\circ$C}
+\vskip 2cm
+%\vfill\eject
+\centerline{\epsffile{pn100.ps}}
+\centerline{Figure 6.11 Adsorption and desorption isotherms for 
+water on Na zeolite Y - 100$^\circ$C}
+\vfill\eject
+%\bigskip
+
+Some of the adsorption isotherms, 
+particularly the 180$^\circ$C and 
+190$^\circ$C isotherms show evidence of 
+the large aliquot effect. This is the phenomenon
+of larger pressure steps giving proportional larger changes in the loading
+that smaller pressure steps. The aliquot refers to the additional mass of 
+gas introduced into the system from one of the calibrated volumes when a
+constant volume gravimetric apparatus is used to study of the sorption of 
+gases on solids. The effect was first observed in metal hydrides. The 
+chemical potential of the gaseous phase is fixed by its pressure and 
+temperature. At equilibrium, the chemical potential of the sorbed phase is 
+equal to that of the gaseous phase. Evidence of both 
+hysteresis and the large aliquot
+effect shows that the chemical potential of the sorbed phase cannot be a 
+unique function of the temperature and loading. This can be understood if 
+the sorbed phase undergoes a change in structure (a phase change with an 
+associated decrease or increase in the entropy of the sorbed phase
+depending upon the nature of the new phase) or if the potential energy of 
+the interior of the zeolite as a function of position changes. 
+This can occur if the zeolite 
+framework expands or contracts on change in loading or if the cations move.
+In zeolite~Y, the number of cation sites that have been identified from  
+crystallographic investigations is much larger than the number of cations 
+present in the cage and therefore the possibility of cations moving away 
+from their initial sites is quite plausible.
+
+Inspection of the adsorption isotherms indicates that each isotherm can 
+be divided into two regions. There is a very steep region at low pressure 
+(${<}1.0 \, {\rm mb}$) and a much less steep region at higher pressure that is 
+almost linear. This
+suggests that two different types of adsorption process are taking place with 
+both regions giving Henry's law-type behaviour (change in loading 
+proportional to change in pressure).  
+At low pressure, highly energetically favourable, fixed adsorption sites are 
+preferentially filled. It is possible that these molecules form 
+coordination complexes around 
+Na$^+$ cations. Such complexes would be less tightly bound to their 
+sites because the water molecules would shield the cation and thus the 
+complex is more likely than a bare cation to move away from its original 
+site. When all the fixed 
+sites are occupied, there is still sufficient volume remaining in the cage
+for additional molecules to enter. These molecules will be able to move  
+relatively freely within the cage and, at sufficient high loading, 
+can interact with other molecules to form a mobile, fluid-like phase. 
+
+In mesoporous materials such as alumina or silica, two mechanisms 
+are generally considered to be able to give rise to hysteresis 
+(Liu, Zhang and Seaton~1993). 
+In certain circumstances that 
+depend upon the nature of the nucleation kinetics of the phase change, a 
+metastable liquid phase can persist below the pressure at which it 
+would ordinarily 
+vapourise. The network mechanism occurs because molecules can only be 
+desorbed from pores that have direct access to the exterior. Single 
+molecules at constrictions between pores can block access to the exterior to
+molecules in the interior cages. A condensed phase can exist in these 
+pores. Ball and Evans~(1987) concluded that the network mechanism is more 
+important in systems where the pore size distribution is not very narrow. 
+However, since zeolites are the classic example of a system with a narrow 
+distribution of pore sizes, it is to be expected that the phase change
+mechanism predominates. It is certainly debatable to what extent the 
+network mechanism gives rise to true hysteresis or whether the kinetics 
+of desorption are sufficiently slow that the system does not reach 
+equilibrium during the duration of the experiment. In the case of 
+Na~zeolite~Y, there are many possible positions for the cations. 
+Because of the presence of the water molecules, the cations can move away 
+from their original positions. The molecules can be left in positions of 
+local energy minimum. This will change the internal potential of the sorbed 
+molecules in the cage and give rise to a different equilibrium loading. The
+time for the cations to return to their position (global energy minima) can
+be very long.
+\bigskip
+
+\leftline{\twelvess 6.4 Fitting of model isotherms}
+{\parindent=0pt
+Three analytical models have been used to try and fit the sorption 
+isotherms.} 
+
+(a) a double Langmuir model
+$$ n = {b_1 N_1 P \over 1 + b_1 P} + {b_2 N_2 P \over 1 + b_2 P} \eqno(6.7) $$
+where $n$ is the number of water molecules sorbed per cage, $N_1, N_2$ are the
+number of sites of type 1 and type 2 respectively, $b_1, b_2$ are constants.
+
+(b) an `exponential-linear' model suggested by the form of the isotherm.
+$$ n = (1 - fe^{- \alpha P} - (1-f)e^{- \beta P})(aP+b) \eqno(6.8) $$
+where $f$ is the fraction of adsorption sites of type~1 and $\alpha$,
+$\beta$, $a$ and $b$ are constants.
+
+(c) the Dubinin-Polanyi model
+$$ \ln n = \ln n_0 - \Biggl( {RT \over E} \Biggr)^2 
+\Biggl( \ln \Biggl( {P_0(T) \over P} \Biggr) \Biggr)^2 \eqno(6.9) $$
+where $n_0$ is the maximum capacity of the cage, $R$ is the molar gas 
+constant, $E$ is a constant, $P_0$ is the saturation
+vapour pressure of water at temperature $T$ and $P$ is the pressure.
+The values of the coefficients obtained are given in tables 6.1--6.5.
+
+Difficulties were encountered with the computer program being unable to 
+find a solution when applying a double Langmuir model to the 
+desorption data. This suggests that this model is not appropriate for the  
+system in the desorption case and might be explained by a fluid-like phase
+persisting to low loading. In the adsorption case, there is a slight trend 
+for the total number of molecules per cage to decrease with temperatures as 
+would be expected. The `linear-exponential' model shows a clearer trend  
+in the number of molecules per cage decreasing with temperature in the 
+adsorption case than for the double Langmuir model, 
+but this is less marked in the desorption case. The values for the  
+parameter $f$ (related to the fraction of molecules in one of the two 
+different types of site) also seem reasonable. For the Dubinin-Polyanyi 
+model with only two adjustable parameters, the sum of squares in the 
+adsorption case is not as good as for the other two models, but there 
+is again a trend for $n_0$, the number of molecules per cage, to decrease
+with temperature. This is not so for the desorption data. 
+
+In sum, none of the three models is very satisfactory as a 
+description of the data, particularly 
+in the desorption case. Tentatively, it can be concluded that 
+the sorbed phase behaves in a different manner during desorption than it
+does for at least part of adsorption isotherm. 
+This supports the idea of a fluid-like phase persisting a low  
+loading on desorption. A more realistic model of the sorbed phase could be
+obtained from a Metropolis {\it et al\/} algorithm simulation.
+\vskip 1.5cm
+\centerline{\vbox{
+\halign{%
+\strut
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#\cr
+\noalign{\hrule}
+&Temperature/&&$b_1/$\hfil&&$N_1$/molecules\hfil&&% 
+$b_2$/\hfil&&$N_2$/molecules\hfil&&Number\hfil&&Sum of\hfil&\cr
+&${{}^\circ}$C&&${\rm mb}^{-1}$\hfil&&per cage\hfil&&${\rm mb}^{-1}$\hfil&&per cage\hfil&&of calls\hfil&&squares\hfil&\cr
+\noalign{\hrule}
+& 100 && 0.0045 && 20.9640 && 1.5149 && 11.7331 && 620 && 0.0078 &\cr
+& 110 && 0.0463 && 7.1871 && 4614.0074 && 8.7597 && 1023 && 0.0264 &\cr
+& 115 && 0.0835 && 4.3677 && 301.0637 && 10.1638 && 42 && 0.0186 &\cr
+& 120 && 0.1222 && 6.4904 && 113.5905 && 7.6291 && 72 && 0.2214 &\cr
+& 130 && 0.0878 && 7.6877 && 58.0793 && 6.9760 && 590 && 0.3273 &\cr
+& 140 && 0.0162 && 10.8570 && 8.7799 && 8.7690 && 577 && 0.0234 &\cr
+& 150 && 0.0506 && 2.5428 && 14.3690 && 10.3512 && --- && 0.0037 &\cr
+& 160 && 0.0363 && 7.0067 && 14.1542 && 7.2051 && 48 && 0.0043 &\cr
+& 170 && 0.0451 && 6.1484 && 18.9847 && 6.9315 && 440 && 0.0472 &\cr
+& 180 && 0.0001 && 930.4073 && 9.8369 && 7.2039 && 617 && 0.1972 &\cr
+& 190 && 0.0293 && 6.8609 && 9.6633 && 6.4714 && 30 && 0.0024 &\cr
+\noalign{\hrule}
+}}}
+\centerline{Table 6.1 Fitting coefficients for double Langmuir model 
+isotherms (adsorption)}
+\vfill\eject
+\smallskip
+\centerline{\vbox{
+\halign{%
+\strut
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#\cr
+\noalign{\hrule}
+&Temperature/&&$f$\hfil&&$\alpha/$\hfil&&$\beta/$\hfil&&$a/$\hfil&&$b/$number\hfil&&Number\hfil&&Sum of\hfil&\cr
+&${}^\circ$C&&\hfil&&${\rm mb}^{-1}$\hfil&&${\rm mb}^{-1}$\hfil&&${\rm mb}^{-1}$\hfil&&of molecules\hfil&&of calls\hfil&&$$squares\hfil&\cr
+\noalign{\hrule}
+& 110 && 0.8142 && 536.5511 && 0.1686 && 0.0806 && 10.6305 && 63 && 0.0088 &\cr
+& 115 && 0.8502 && 56.1559 && 0.2384 && 0.0546 && 11.7667 && 16 && 0.0045 &\cr
+& 120 && 0.7071 && 45.0147 && 0.3728 && 0.0963 && 10.1941 && 19 && 0.1212 &\cr
+& 130 && 0.6786 && 25.8430 && 0.3343 && 0.1130 && 9.4764 && 19 && 0.0606 &\cr
+& 140 && 0.8328 && 4.2296 && 0.3123 && 0.1065 && 9.2213 && 24 && 0.0134 &\cr
+& 150 && 0.7707 && 4.7231 && 0.0477 && $-0.0218$ && 13.1745 && 36 && 0.0020 &\cr
+& 160 && 0.7579 && 10.6098 && 0.3545 && 0.0953 && 8.1465 && 23 && 0.0716 &\cr
+& 170 && 0.7097 && 16.9650 && 0.6494 && 0.1001 && 7.7380 && 22 && 0.1461 &\cr
+& 180 && 0.7624 && 9.5330 && 0.4072 && 0.0865 && 7.4425 && 15 && 0.0390 &\cr
+& 190 && 0.7814 && 7.3983 && 0.3367 && 0.0810 && 7.0176 && 10 && 0.0149 &\cr
+\noalign{\hrule}
+}}}
+\centerline{Table 6.2 Fitting coefficients for `linear-exponential' model
+isotherms (adsorption)}
+\smallskip
+\centerline{\vbox{
+\halign{%
+\strut
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\enspace&
+\vrule#\cr
+\noalign{\hrule}
+&Temperature/&&$f$\hfil&&$\alpha/$\hfil&&$\beta/$\hfil&&$a/$\hfil&&$b/$number\hfil&&Number\hfil&&Sum of\hfil&\cr
+&${}^\circ$C&&\hfil&&${\rm mb}^{-1}$\hfil&&${\rm mb}^{-1}$\hfil&&${\rm mb}^{-1}$\hfil&&of molecules\hfil&&of calls\hfil&&$$squares\hfil&\cr
+\noalign{\hrule}
+& 100 && 0.6259 && 13.1656 && 0.0338 && 0.0576 && 14.6838 && 87 && 0.0066 &\cr
+& 110 && 0.5276 && 4.7298 && 0.0258 && 0.0342 && 15.8433 && 259 && 0.0172 &\cr
+& 115 && 0.9333 && 34.0825 && 0.1461 && 0.1992 && 7.8394 && 109 && 0.0151 &\cr
+& 120 && 0.8543 && 13.5000 && 0.1204 && 0.1616 && 8.3868 && 28 && 0.0029 &\cr
+& 130 && 0.9620 && 47.5980 && 0.1459 && 0.1623 && 7.6360 && 73 && 0.1849 &\cr
+& 140 && 1.3311 && 9.2019 && 0.0522 && 0.2304 && 4.8004 && 275 && 0.0778 &\cr
+& 150 && $-3.8437$ && 9.1787 && 9.1787 && 0.1447 && 6.8137 && 209 && 0.8057 &\cr
+& 160 && 0.08300 && 10.0139 && 0.0716 && 0.1499 && 6.8294 && 28 && 0.0054 &\cr
+& 170 && 2.0131 && 294.2770 && 0.0698 && 0.2326 && 2.7790 && 78 && 0.0344 &\cr
+& 180 && 0.5797 && 10.2980 && 0.0319 && 0.0983 && 9.1491 && 510 && 0.1026 &\cr
+& 190 && 0.3533 && 9.2786 && 0.0053 && 0.2176 && 15.0373 && 516 && 0.1707 &\cr
+\noalign{\hrule}
+}}}
+\centerline{Table 6.3 Fitting coefficients for `linear-exponential' model
+(desorption)}
+\smallskip
+\centerline{\vbox{
+\halign{%
+\strut
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#\cr
+\noalign{\hrule}
+&Temperature/&&$n_0/$\hfil&&$E/$\hfil&&Sum of\hfil&\cr
+&${}^\circ$C&&number of molecules&&${\rm J} \, {\rm mol}^{-1}$\hfil&&$$squares\hfil&\cr
+\noalign{\hrule}
+& 110 && 17.15 && 22486.39 && 0.0057 &\cr
+& 115 && 14.93 && 27358.98 && 0.1346 &\cr
+& 120 && 19.22 && 20949.11 && 0.0073 &\cr
+& 130 && 13.91 && 31531.14 && 0.0894 &\cr
+& 140 && 14.01 && 31289.67 && 0.1864 &\cr
+& 150 && 12.08 && 39032.97 && 0.1098 &\cr
+& 160 && 12.65 && 35202.61 && 0.1725 &\cr
+& 170 && 10.02 && 52137.98 && 0.3588 &\cr
+& 180 && 11.53 && 39954.09 && 0.1583 &\cr
+& 190 && 10.60 && 43545.61 && 0.1607 &\cr
+\noalign{\hrule}
+}}}
+\centerline{Table 6.4 Fitting coefficients for Dubinin-Polanyi model
+(adsorption)}
+\vskip 1.5cm
+\centerline{\vbox{
+\halign{%
+\strut
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#&\enspace\hfil#\hfil\enspace&
+\vrule#\cr
+\noalign{\hrule}
+&Temperature/\hfil&&$n_0/$\hfil&&$E/$\hfil&&Sum of\hfil&\cr
+&${}^\circ$C\hfil&&number of molecules\hfil&&${\rm J} \, {\rm mol}^{-1}$\hfil&&$$squares\hfil&\cr
+\noalign{\hrule}
+& 110 && 12.05 && 55882.67 && 0.1156 &\cr
+& 115 && 13.60 && 52224.13 && 0.0185 &\cr
+& 120 && 13.86 && 36870.37 && 0.0533 &\cr
+& 130 && 14.60 && 33392.83 && 0.0684 &\cr
+& 140 && 14.49 && 35493.82 && 0.0093 &\cr
+& 150 && 13.27 && 52424.66 && 0.0001 &\cr
+& 160 && 13.40 && 38039.62 && 0.0150 &\cr
+& 170 && 12.85 && 41191.42 && 0.3588 &\cr
+& 180 && 12.64 && 41195.27 && 0.0110 &\cr
+& 190 && 12.33 && 41502.42 && 0.0104 &\cr
+\noalign{\hrule}
+}}}
+\centerline{Table 6.5 Fitting coefficients for Dubinin-Polanyi model
+(desorption)}
+\vfill\eject
+
+\leftline{\twelvess 6.5 Effective chemical diffusion coefficient}
+{\parindent=0pt
+Kinetics data (time v.~change in loading data) was recorded by the IGA for
+each pressure step. Periodically during each pressure step, the 
+IGA software attempted to fit a curve of the form
+$$ \Delta m = \Delta m_\infty (1 - \exp (-kt)) \eqno(6.10) $$
+to the data that had been gathered upto time $t$.
+$k$ is the characteristic timescale of the sorption process. 
+$\Delta m_\infty$ is the equilibrium mass change, negative for a desorption  
+step. If $\Delta m$ was found to be ${>}99$\% of $\Delta m_\infty$, the 
+system 
+was deemed to be sufficiently close to equilibrium to move on to the next 
+point on the isotherm. Because of heat transport effects, $k$ will not, in 
+general, be related simply to the chemical diffusion coefficient (see section 
+3.2) For this reason, the simple expression (6.10) is used to fit the data. 
+The adsorption 
+of water on zeolite~Y is a highly exothermic process 
+(${\sim}65 \, {\rm kJ \, mol}^{-1}$) and 
+desorption is consequently a highly 
+endothermic process. It is to be 
+expected that the temperature of the sample will rise during adsorption by 
+several tens of kelvins or more. This will have the effect of increasing  
+significantly the time taken for the system to reach equilibrium and thus the 
+effective chemical diffusion coefficient will be much lower than the true
+chemical diffusion coefficient. Because of the energetic asymmetry between
+adsorption and desorption processes, the effective chemical diffusion 
+coefficients as a function of loading for the two situations will be 
+different. This shown in figures 6.12--6.21. For a solution of 
+Fick's law for a sphere, 
+$k$ is related to the chemical diffusion coefficient 
+$D_c$ by the relationship 
+$$ k = {D_c \over \pi a^2} \eqno(6.11) $$ 
+where $a$ is the radius of the spherical
+crystallites. By analogy, the effective chemical diffusion coefficient 
+$D_{\rm eff}$
+is defined by $$ k = {D_{\rm eff} \over \pi a^2}. \eqno(6.12) $$
+where $a$ is the effective mean radius of the crystallites, taken to be 
+$10 \, \mu{\rm m}$ for the Na~zeolite~Y sample with which 
+the measurements were made.} 
+\vfill\eject
+
+\centerline{\epsffile{nmt190.ps}}
+\centerline{Figure 6.12 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 190$^\circ$C}
+\centerline{\epsffile{nmt180.ps}}
+\centerline{Figure 6.13 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 180$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nmt170.ps}}
+\centerline{Figure 6.14 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 170$^\circ$C}
+\centerline{\epsffile{nmt160.ps}}
+\centerline{Figure 6.15 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 160$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nmt150.ps}}
+\centerline{Figure 6.16 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 150$^\circ$C}
+%\epsffile{nmt140.ps}
+\centerline{\epsffile{nmt130.ps}}
+\centerline{Figure 6.17 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 130$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nmt120.ps}}
+\centerline{Figure 6.18 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 120$^\circ$C}
+\centerline{\epsffile{nmt115.ps}}
+\centerline{Figure 6.19 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 115$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nmt110.ps}}
+\centerline{Figure 6.20 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 110$^\circ$C}
+\centerline{\epsffile{nmt100.ps}}
+\centerline{Figure 6.21 Effective chemical diffusion coefficient for} 
+\centerline{adsorption and desorption of water on Na zeolite Y - 100$^\circ$C}
+\vfill\eject
+
+The effect of exothermic adsorption on the measured chemical diffusion 
+coefficient can be ameliorated by increasing the rate of heat transport away 
+from the sample. There are a number of ways of doing this. The surface area of 
+the sample can be increased by spreading it out on a metal pan. The metal 
+pan will also remove heat from the sample by conduction. For some 
+systems, an inert carrier gas such as helium can be passed over the sample. 
+This would not be possible for a zeolitic system as the helium would be 
+physisorbed by the zeolite to a certain extent and thus a codiffusion 
+situation would exist that would obscure both equilibrium and kinetics 
+data. Another disadvantage is that the flowing carrier gas would tend to 
+disturb the sample pan producing spurious mass readings. The glass bulb used
+in the experiment at hand has the advantage that the sample is less likely to
+be accidently displaced by pressure change or turbulence 
+than for a pan, but has the disadvantage that the rate of heat transport away 
+from bulb is low leading the to the measured effective chemical 
+diffusion coefficients being significantly lower 
+(by 3--4 orders of magnitude) than the expected true chemical diffusion 
+coefficient because of heat transport effects.
+\bigskip
+
+\leftline{\twelvess 6.6 Ratio of the chemical diffusion coefficient to the
+tracer diffusion}
+{\parindent=0pt
+The ratio of the chemical diffusion coefficient to the tracer diffusion 
+coefficient is given by 
+$$ {D_c \over D_t} = {f_M \over f_t} {n \over RT}
+\Biggl( {{\partial \mu} \over {\partial n}} \Biggr)_T. \eqno(6.13) $$ 
+The ratio of the 
+mobility correlation factor to the tracer correlation factor $f_M/f_t$ will,
+in general, be close to unity. $\mu = \mu_0 (T) + RT \ln (P/P_0)$, which 
+on differentiating with respect to $n$ at constant $T$ gives 
+$$\eqalignno{
+\Biggl( {{\partial \mu} \over {\partial n}} \Biggr)_T &= 
+RT \Biggl( {{\partial \ln P} \over {\partial n}} \Biggr)_T \cr
+&= {n \over P} \Biggl( {{\partial P} \over {\partial n}} \Biggr)_T. 
+& (6.14) \cr
+}$$
+$D_c/D_t$ has been determined as a function of loading 
+from both the adsorption and desorption 
+isotherms. This was done by fitting a polynomial (represented in its 
+Chebyshev series form) of upto sixth order to
+loading against 
+the natural logarithim of the pressure using NAG routine E02ADF. The 
+polynomial that gave the best fit (not necessarily the sixth order 
+polynomial) was differentiated at the required loadings and the derivative 
+multiplied by $RT$. The results are shown in figures 6.22--6.31. For 
+adsorption, the general trend is for $D_c/D_t$ to have a value of 15--20 at 
+the lowest measured loading. $D_c/D_t$ drops off rapidly to a value of 
+${\sim}4$. In some cases, there is a minimum is reached followed by a second 
+smaller maximum. The higher temperature isotherms show definite evidence that 
+$D_c/D_t$ has peaked at low loading. For lower temperatures, $D_c/D_t$ is 
+still increasing at low loading, but this is not surprising as loading at 
+low pressure is greater at lower temperatures. For desorption,  
+$D_c/D_t$ is increasing at low pressure and reaches a maximum of 
+${\sim}10$. The point of inflection for the desorption values appears to 
+occur at a value close to the second maxima 
+(or corresponding point of inflection). It should also be noted that 
+although, from theoretical considerations, 
+${D_c/D_t \to 1}$ as ${n \to 0}$, the 
+adsorption values do not contradict this as they were obtained for loading of 
+several molecules per cage. It is interesting that the predicted form of 
+the $D_c/D_t$ from the double Langmuir model can have the form of a 
+curve with two maxima. This provides tentative support for the notion that 
+two different types of adsorption site exist in the zeolite cage.}
+\vfill\eject
+
+\centerline{\epsffile{nr190.ps}}
+\centerline{Figure 6.22 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 190$^\circ$C}
+\centerline{\epsffile{nr180.ps}}
+\centerline{Figure 6.23 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 180$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nr170.ps}}
+\centerline{Figure 6.24 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 170$^\circ$C}
+\centerline{\epsffile{nr160.ps}}
+\centerline{Figure 6.25 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 160$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nr150.ps}}
+\centerline{Figure 6.26 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 150$^\circ$C}
+\centerline{\epsffile{nr140.ps}}
+\centerline{Figure 6.27 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 140$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nr130.ps}}
+\centerline{Figure 6.28 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 130$^\circ$C}
+\centerline{\epsffile{nr120.ps}}
+\centerline{Figure 6.29 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 120$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nr115.ps}}
+\centerline{Figure 6.30 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 115$^\circ$C}
+\centerline{\epsffile{nr110.ps}}
+\centerline{Figure 6.31 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 110$^\circ$C}
+\vfill\eject
+\centerline{\epsffile{nr100.ps}}
+\centerline{Figure 6.32 $D_c/D_t$ for adsorption and desorption of water on Na zeolite Y - 100$^\circ$C}
+\vfill\eject
+
+\leftline{\twelvess 6.7 Entropy and enthalpy of the sorbed phase}
+{\parindent=0pt
+An estimate of the entropy and enthalpy of the sorbed phase as a function of
+loading can be made if the two state functions are assumed to be 
+functions of loading only. This is perhaps not an unreasonable assumption to
+make about a metal hydride system consisting of protons localised on 
+well-defined sites, but is somewhat more controversial for the 
+fluid-like phases that can exist in zeolites where it might be expected 
+that the entropy would be (at least a weak) function of temperature. 
+Nevertheless, because the method is dependent upon the model of the 
+sorbate used, such an estimate is informative. The molar Gibbs function 
+$g$ is defined by
+$$ g = h - Ts \eqno(6.15) $$
+where $h$ is the molar enthalpy and $s$ is the molar entropy.
+For a single phase, the molar Gibbs function $\mu$ is equal to the chemical 
+potential. When the sorbed phase is in equilibrium with the gaseous phase
+$$\eqalignno{ 
+\mu &= h(n) - Ts(n)\cr
+&= \mu_0(T) + RT \ln \Biggl( {P \over P_0} \Biggr). & (6.16) \cr 
+}$$
+For each desired loading on an adsorption or desorption isotherm, 
+the corresponding pressure can be deduced and thus the chemical 
+potential calculated. A straight line function is then fitted to the 
+loading v.~chemical potential data giving the molar entropy as the gradient 
+and the molar enthalpy as the intercept.}
+
+For the present case, figures~6.33 and~6.34 show the molar 
+entropy values and figures~6.35 and~6.36 the molar 
+enthalpy values. The entropy values are with respect
+to an arbitrary reference value. On adsorption, a step decrease of 
+${\sim}90 \, {\rm JK}^{-1} {\rm mol}^{-1}$ occurs in the molar 
+entropy at a loading of 
+${\sim}7.3$ molecules per cage. This indicates a change of phase to a more 
+ordered state. The molar enthalpy results suggest that at lower loading,
+very exothermic fixed adsorption sites around the cations are occupied. 
+After the phase change, 
+adsorbed molecules enter a condensed fluid-like phase with less evolution 
+of heat.
+At higher loading, the molar enthalpy tends towards a value of 
+${\sim}-50 \, {\rm kJ} \, {\rm mol}^{-1}$. This is not inconsistent with 
+the usually quoted value for the heat of adsorption of 
+${\sim}65 \, {\rm kJ} \, {\rm mol}^{-1}$ as this is a integral value averaged
+over all loadings. The desorption results are in a different loading range
+(0--5 molecules per cage compared to 7--9 molecules per cage for the 
+adsorption case), but also indicate a phase change at ${\sim} 4.5$
+molecules per cage, but from a less ordered to more ordered phase on reducing
+the loading. This may be associated with a relatively 
+disordered fluid-like phase being converted to a fixed phase. This 
+is supported by the fact that in the adsorption case at high loading, the 
+molar entropy is ${\sim}315 \, {\rm JK}^{-1} {\rm mol}^{-1}$ compared to
+${\sim}335 \, {\rm JK}^{-1} {\rm mol}^{-1}$ in the desorption case indicating
+that the 
+fluid-like phase is preserved at loading below which the phase change
+occurs on adsorption. The slightly greater value in the desorption case is to
+be expected as the molecules at lower loading will have greater volume to
+move in and thus will be more disordered. 
+\vskip 1cm
+\centerline{\epsffile{sad.ps}}
+\centerline{Figure 6.33 Molar entropy of sorbed phase of water on 
+Na zeolite Y - adsorption}
+\centerline{\epsffile{sde.ps}}
+\centerline{Figure 6.34 Molar entropy of sorbed phase of water on 
+Na zeolite Y - desorption}
+\vfill\eject
+\centerline{\epsffile{had.ps}}
+\centerline{Figure 6.35 Molar enthalpy of sorbed phase of water on 
+Na zeolite Y - adsorption}
+\bigskip
+\centerline{\epsffile{hde.ps}}
+\centerline{Figure 6.36 Molar enthalpy of sorbed phase of water on 
+Na zeolite Y - desorption}
+\vfill\eject
+
+
